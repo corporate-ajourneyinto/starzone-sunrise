@@ -2,6 +2,7 @@ import Foundation
 
 enum MainTab: String, CaseIterable, Identifiable {
     case map = "Karte"
+    case festivals = "Festivals"
     case quests = "Quests"
     case community = "Community"
     case wallet = "Wallet"
@@ -13,6 +14,7 @@ enum MainTab: String, CaseIterable, Identifiable {
     var systemImage: String {
         switch self {
         case .map: return "map.fill"
+        case .festivals: return "music.mic"
         case .quests: return "trophy.fill"
         case .community: return "person.3.fill"
         case .wallet: return "ticket.fill"
