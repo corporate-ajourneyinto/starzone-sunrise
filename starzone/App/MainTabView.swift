@@ -15,6 +15,12 @@ struct MainTabView: View {
                     }
                     .tag(MainTab.map)
 
+                EventsView()
+                    .tabItem {
+                        Label(MainTab.events.rawValue, systemImage: MainTab.events.systemImage)
+                    }
+                    .tag(MainTab.events)
+
                 FestivalsView()
                     .tabItem {
                         Label(MainTab.festivals.rawValue, systemImage: MainTab.festivals.systemImage)

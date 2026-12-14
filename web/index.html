@@ -52,7 +52,8 @@
       </a>
 
       <nav class="desktop-nav" aria-label="Hauptnavigation">
-        <button class="nav-pill active" data-tab="festivals">Festivals</button>
+        <button class="nav-pill active" data-tab="events">Events</button>
+        <button class="nav-pill" data-tab="festivals">Festivals</button>
         <button class="nav-pill" data-tab="map">Karte &amp; Line-up</button>
         <button class="nav-pill" data-tab="quests">Quests</button>
         <button class="nav-pill" data-tab="community">Community</button>
@@ -75,8 +76,71 @@
 
   <!-- Main Content Shell -->
   <main id="app-main" class="app-main">
+    <!-- TAB 0: EVENTS (starzone.ch/de/page/events + MS Fabric EventData-Feed.json) -->
+    <section id="tab-events" class="tab-panel active" aria-labelledby="events-heading">
+      <div class="section-intro">
+        <div>
+          <span class="eyebrow">STARZONE EVENTS · MS FABRIC LIVE-FEED &amp; HIGHLIGHTS</span>
+          <h1 id="events-heading">Aktuelle Event &amp; Festival Highlights</h1>
+        </div>
+        <div class="events-header-meta">
+          <span class="pill pill-red-soft" id="events-fabric-badge">MS Fabric Feed: lädt…</span>
+          <button class="btn btn-outline btn-sm" id="events-refresh-btn" title="Live aus EventData-Feed.json aktualisieren">↻ Live laden</button>
+        </div>
+      </div>
+
+      <!-- Horizontal Highlight Carousel (like starzone.ch/de/page/events) -->
+      <div id="events-highlights-strip" class="events-highlights-strip" aria-label="Aktuelle Festival Highlights"></div>
+
+      <!-- Alle Veranstaltungen + starzone Filters -->
+      <div class="section-intro" style="margin-top:28px;">
+        <div>
+          <h2 class="section-sub-h2">Alle Veranstaltungen</h2>
+          <p class="subtext" id="events-count-label">Lade Veranstaltungen…</p>
+        </div>
+      </div>
+
+      <div class="events-filter-panel card">
+        <div class="events-filter-top">
+          <div class="filter-pills" id="events-benefit-pills" role="tablist" aria-label="Ticket-Vorteile"></div>
+          <div class="search-box" style="max-width:360px;">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input id="events-search" type="search" placeholder="Suche nach Künstler, Veranstaltung oder Ort" autocomplete="off" />
+            <button id="events-search-clear" class="search-clear hidden" aria-label="Suche leeren">✕</button>
+          </div>
+        </div>
+        <div class="events-filter-selects">
+          <label class="select-chip">
+            <span>📅</span>
+            <select id="events-month-select" aria-label="Nach Monat filtern">
+              <option value="Alle">Alle Daten</option>
+            </select>
+          </label>
+          <label class="select-chip">
+            <span>🎵</span>
+            <select id="events-category-select" aria-label="Nach Kategorie filtern">
+              <option value="Alle">Alle Kategorien</option>
+            </select>
+          </label>
+          <label class="select-chip">
+            <span>📍</span>
+            <select id="events-city-select" aria-label="Nach Stadt filtern">
+              <option value="Alle">Alle Städte</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div id="events-grid" class="events-grid"></div>
+      <div id="events-empty" class="empty-card hidden">
+        <div class="empty-icon">🎟️</div>
+        <h3>Keine Veranstaltungen gefunden</h3>
+        <p id="events-empty-text">Passe deine Filter oder den Suchbegriff an.</p>
+      </div>
+    </section>
+
     <!-- TAB 1: FESTIVALS -->
-    <section id="tab-festivals" class="tab-panel active" aria-labelledby="festivals-heading">
+    <section id="tab-festivals" class="tab-panel" aria-labelledby="festivals-heading">
       <div class="section-intro">
         <div>
           <span class="eyebrow">STARZONE MAGAZIN · KONZERTE &amp; FESTIVALS</span>
@@ -302,11 +366,11 @@
 
   <!-- Mobile Bottom Tab Bar -->
   <nav class="mobile-tabbar" aria-label="Mobile Navigation">
-    <button class="mobile-tab active" data-tab="festivals"><span>🎤</span><small>Festivals</small></button>
+    <button class="mobile-tab active" data-tab="events"><span>🎟️</span><small>Events</small></button>
+    <button class="mobile-tab" data-tab="festivals"><span>🎤</span><small>Festivals</small></button>
     <button class="mobile-tab" data-tab="map"><span>🗺️</span><small>Karte</small></button>
     <button class="mobile-tab" data-tab="quests"><span>🏆</span><small>Quests</small></button>
-    <button class="mobile-tab" data-tab="community"><span>👥</span><small>Crew</small></button>
-    <button class="mobile-tab" data-tab="wallet"><span>🎟️</span><small>Wallet</small></button>
+    <button class="mobile-tab" data-tab="wallet"><span>💳</span><small>Wallet</small></button>
   </nav>
 
   <!-- Article Reader Modal -->

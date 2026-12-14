@@ -26,6 +26,8 @@
 		D8156C3E0A98A27362E0AE90 /* PortalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD739A6BA9E1B45E53AC2FD9 /* PortalsView.swift */; };
 		A1B2C3D4E5F60718293A4B5C /* FestivalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1E2D3C4B5A69788796A5B4C /* FestivalsView.swift */; };
 		B2C3D4E5F60718293A4B5C6D /* festivals_content.json in Resources */ = {isa = PBXBuildFile; fileRef = E2D3C4B5A69788796A5B4C3D /* festivals_content.json */; };
+		C1D2E3F4A5B60718293A4B5C /* EventsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E2F3A4B5C69788796A5B4C /* EventsView.swift */; };
+		C2D3E4F5A6B708192A3B4C5D /* events_feed.json in Resources */ = {isa = PBXBuildFile; fileRef = D2E3F4A5B6C798897A6B5C4D /* events_feed.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -50,6 +52,8 @@
 		DD739A6BA9E1B45E53AC2FD9 /* PortalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalsView.swift; sourceTree = "<group>"; };
 		F1E2D3C4B5A69788796A5B4C /* FestivalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FestivalsView.swift; sourceTree = "<group>"; };
 		E2D3C4B5A69788796A5B4C3D /* festivals_content.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = festivals_content.json; sourceTree = "<group>"; };
+		D1E2F3A4B5C69788796A5B4C /* EventsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsView.swift; sourceTree = "<group>"; };
+		D2E3F4A5B6C798897A6B5C4D /* events_feed.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = events_feed.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -126,6 +130,7 @@
 			children = (
 				5DAA5F6C81D05CFF9D51E4D1 /* FestivalSeedData.swift */,
 				E2D3C4B5A69788796A5B4C3D /* festivals_content.json */,
+				D2E3F4A5B6C798897A6B5C4D /* events_feed.json */,
 			);
 			path = Data;
 			sourceTree = "<group>";
@@ -158,6 +163,7 @@
 				CB0200CE7CD0FBB82FAF4372 /* LiveCamBackstageView.swift */,
 				DD739A6BA9E1B45E53AC2FD9 /* PortalsView.swift */,
 				F1E2D3C4B5A69788796A5B4C /* FestivalsView.swift */,
+				D1E2F3A4B5C69788796A5B4C /* EventsView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -223,6 +229,7 @@
 				79D4FA0E8511866808DEC3B4 /* Assets.xcassets in Resources */,
 				6182A98475AC52F36CA2BB44 /* PrivacyInfo.xcprivacy in Resources */,
 				B2C3D4E5F60718293A4B5C6D /* festivals_content.json in Resources */,
+				C2D3E4F5A6B708192A3B4C5D /* events_feed.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -249,6 +256,7 @@
 				5B33A7416E558582E69266AC /* LiveCamBackstageView.swift in Sources */,
 				D8156C3E0A98A27362E0AE90 /* PortalsView.swift in Sources */,
 				A1B2C3D4E5F60718293A4B5C /* FestivalsView.swift in Sources */,
+				C1D2E3F4A5B60718293A4B5C /* EventsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

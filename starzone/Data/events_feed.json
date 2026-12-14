@@ -1,0 +1,604 @@
+{
+  "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
+  "starzoneEventsURL": "https://starzone.ch/de/page/events",
+  "fetchedAt": "2026-12-14T14:57:10Z",
+  "fabricCount": 1,
+  "totalCount": 20,
+  "events": [
+    {
+      "id": "fabric-21725632",
+      "source": "msFabric",
+      "isHighlight": true,
+      "title": "Rolando Villazón & Xavier de Maistre - Serenata Latina",
+      "artist": "Rolando Villazón & Xavier de Maistre",
+      "venue": "Tonhalle - Grosser Saal",
+      "city": "Zürich",
+      "address": "Claridenstrasse 7, 8002 Zürich",
+      "dateLabel": "06.06.2027",
+      "timeLabel": "19:30",
+      "startIso": "2027-06-06T19:30:00+02:00",
+      "category": "Kultur",
+      "genre": "Classic",
+      "badges": [
+        "MS Fabric Feed",
+        "Priority Tickets",
+        "Fanticket"
+      ],
+      "imageURL": "https://www.ticketcorner.ch/obj/media/CH-eventim/teaser/fantickets/2026/rolando-villazon-tickets-2027-v3.jpg",
+      "ticketURL": "https://www.ticketcorner.ch/event/rolando-villazon-xavier-de-maistre-tonhalle-zuerich-21725632/?affiliate=HCR",
+      "minPrice": 10.7,
+      "maxPrice": 232.9,
+      "priceCategories": [
+        "Premium Sitzplatz (232,90 CHF)",
+        "1. Kategorie (192,90 CHF)",
+        "2. Kategorie (152,90 CHF)",
+        "3. Kategorie (122,90 CHF)",
+        "4. Kategorie (82,80 CHF)",
+        "5. Kategorie Hörplätze (10,70 CHF)",
+        "Bühnenplatz (82,80 CHF)"
+      ],
+      "rating": 4.5,
+      "ratingCount": 8,
+      "promoter": "Concerts Pamplona GmbH",
+      "paragraphs": [
+        "Die Weltstars Rolando Villazón und Xavier de Maistre nehmen das Publikum mit auf eine emotionale Reise. Der weltweit gefeierte und beliebte Startenor und der herausragende Harfenist präsentieren ihren umjubelten Liederabend »Serenata Latina«. Auf dem Programm stehen die schönsten Momente von Komponisten wie Ginastera, Guastavino und de Falla. Ein berührender Abend mit südamerikanischem Flair.",
+        "Rolando Villazón lebt in Paris. Er gilt als einer der vielseitigsten Künstler unserer Zeit und ist auch als Regisseur, Schriftsteller, TV- und Radio-Persönlichkeit, Intendant der Salzburger Mozartwoche und künstlerischer Leiter der Stiftung Mozarteum bekannt.",
+        "Xavier de Maistre gilt international als einer der besten Harfenisten. Im Alter von nur 25 Jahren wurde er als erster französischer Musiker bei den Wiener Philharmonikern aufgenommen. Als Solist spielt er regelmäßig mit den renommiertesten Orchestern.",
+        "Besetzung\nRolando Villazón (Tenor)\nXavier de Maistre (Harfe)",
+        "Programm\nWerke u.a. von Ginastera,\nGuastavino und de Falla",
+        "Konzertdauer\nca. 1 Stunde 45 Minuten\ninkl. Pause (ca. 25 Minuten)"
+      ]
+    },
+    {
+      "id": "starzone-sunice-festival-st-moritz-2027-sunrise",
+      "source": "starzone.ch",
+      "isHighlight": true,
+      "title": "SunIce Festival St. Moritz 2027",
+      "artist": "SunIce Festival St. Moritz 2027",
+      "venue": "Salastrains",
+      "city": "St. Moritz",
+      "address": "Salastrains, ST. MORITZ",
+      "dateLabel": "01.04.2027 - 03.04.2027",
+      "timeLabel": "",
+      "startIso": "2027-04-01T18:00:00+02:00",
+      "category": "Festival",
+      "genre": "Festival",
+      "badges": [
+        "Discounted Tickets"
+      ],
+      "imageURL": "https://starzone.ch/thumb/NGEwMjUzZDBmMjkyNTY4ZTAyZWZiMzQ2Njk5YjRlZmFfODk0YjBiYjRmMzg1YWIxMzkyZDYzZDg2YjE0MGI0MzkuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/sunice-festival-st-moritz-2027-sunrise",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "SunIce Festival St. Moritz 2027 findet am 01.04.2027 - 03.04.2027 in Salastrains, ST. MORITZ statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-greenfield-festival-2027",
+      "source": "starzone.ch",
+      "isHighlight": true,
+      "title": "Greenfield Festival 2027",
+      "artist": "Greenfield Festival 2027",
+      "venue": "Flugplatz",
+      "city": "Interlaken",
+      "address": "Flugplatz, INTERLAKEN",
+      "dateLabel": "10.06.2027 - 12.06.2027",
+      "timeLabel": "",
+      "startIso": "2027-06-10T18:00:00+02:00",
+      "category": "Festival",
+      "genre": "Festival",
+      "badges": [
+        "Discounted Tickets"
+      ],
+      "imageURL": "https://starzone.ch/thumb/NTI1OTY5M2I2NjdiYTMxYzYxMDI4ZWIzNDk4M2VlZGZfYzQ5YmZjY2VhYzk2YTc5OTUyYWQxYzU0ZjlkNjg2ZWMuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/greenfield-festival-2027",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Greenfield Festival 2027 findet am 10.06.2027 - 12.06.2027 in Flugplatz, INTERLAKEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-caribana-festival-2027",
+      "source": "starzone.ch",
+      "isHighlight": true,
+      "title": "Caribana Festival 2027",
+      "artist": "Caribana Festival 2027",
+      "venue": "Caribana Festival",
+      "city": "Crans",
+      "address": "Caribana Festival, CRANS",
+      "dateLabel": "16.06.2027 - 19.06.2027",
+      "timeLabel": "",
+      "startIso": "2027-06-16T18:00:00+02:00",
+      "category": "Festival",
+      "genre": "Festival",
+      "badges": [
+        "Discounted Tickets"
+      ],
+      "imageURL": "https://starzone.ch/thumb/YTc5Y2VhY2RjZDAwOTU1N2UyMjE5NWU2ZDQwMTJmNjZfY2MzOWI0NzE0MjQ1OTdhMDZjOWE5YmU0MTVjN2MyZWUuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/caribana-festival-2027",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Caribana Festival 2027 findet am 16.06.2027 - 19.06.2027 in Caribana Festival, CRANS statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-summerstage-2027-1",
+      "source": "starzone.ch",
+      "isHighlight": true,
+      "title": "Summerstage 2027",
+      "artist": "Summerstage 2027",
+      "venue": "Park im Grünen",
+      "city": "Basel",
+      "address": "Park im Grünen, BASEL",
+      "dateLabel": "01.07.2027 - 03.07.2027",
+      "timeLabel": "",
+      "startIso": "2027-07-01T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "Discounted Tickets"
+      ],
+      "imageURL": "https://starzone.ch/thumb/NzQ0NjFmYjQwNDY1YmMxOGIxOTkzY2Y5MWFjMmYzOGNfMmJlNDIwZThjZWEyNjk1ODVmYTlhNGNlOGE1MWU2Y2MuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/summerstage-2027-1",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Summerstage 2027 findet am 01.07.2027 - 03.07.2027 in Park im Grünen, BASEL statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-openair-st-gallen-2027",
+      "source": "starzone.ch",
+      "isHighlight": true,
+      "title": "OpenAir St.Gallen 2027",
+      "artist": "OpenAir St.Gallen 2027",
+      "venue": "Sittertobel",
+      "city": "St. Gallen",
+      "address": "Sittertobel, ST. GALLEN",
+      "dateLabel": "01.07.2027 - 04.07.2027",
+      "timeLabel": "",
+      "startIso": "2027-07-01T18:00:00+02:00",
+      "category": "Festival",
+      "genre": "Festival",
+      "badges": [
+        "Discounted Tickets"
+      ],
+      "imageURL": "https://starzone.ch/thumb/YmJkMzYyNzI0Nzc2NzdmYjQ4ZjhkNjlkYTllODE0M2NfM2EwYWQ1ZGEyODk1OTViYjY4MjY0YjZjZGZlMjhjOGYuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/openair-st-gallen-2027",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "OpenAir St.Gallen 2027 findet am 01.07.2027 - 04.07.2027 in Sittertobel, ST. GALLEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-moonandstars-2027",
+      "source": "starzone.ch",
+      "isHighlight": true,
+      "title": "Moon+Stars 2027",
+      "artist": "Moon+Stars 2027",
+      "venue": "Piazza Grande",
+      "city": "Locarno",
+      "address": "Piazza Grande, LOCARNO",
+      "dateLabel": "15.07.2027 - 25.07.2027",
+      "timeLabel": "",
+      "startIso": "2027-07-15T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "Discounted Tickets"
+      ],
+      "imageURL": "https://starzone.ch/thumb/OWEzY2YxZmE5YWM3MzdiNzFkYTJkYzAzODM2MjNjY2RfYWZlZjE0MjZiNTJmYTZlMTUyNmFkYjcwNTE5ZmRmOWYuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/moonandstars-2027",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Moon+Stars 2027 findet am 15.07.2027 - 25.07.2027 in Piazza Grande, LOCARNO statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-stars-in-town-2027",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Stars in Town 2027",
+      "artist": "Stars in Town 2027",
+      "venue": "Herrenacker",
+      "city": "Schaffhausen",
+      "address": "Herrenacker, SCHAFFHAUSEN",
+      "dateLabel": "03.08.2027 - 14.08.2027",
+      "timeLabel": "",
+      "startIso": "2027-08-03T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "Discounted Tickets"
+      ],
+      "imageURL": "https://starzone.ch/thumb/NTNjMjhiZDQ5MTk3NmE3OWM0ZTc2OTE4Y2U1ZjI4MzNfYzIyYWNjOGViNmU5YjYzODlmZDA2M2Q5Y2U0MmQ0M2UuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/stars-in-town-2027",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Stars in Town 2027 findet am 03.08.2027 - 14.08.2027 in Herrenacker, SCHAFFHAUSEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-seaside-festival-2027",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Seaside Festival 2027",
+      "artist": "Seaside Festival 2027",
+      "venue": "Spiezer Bucht",
+      "city": "Spiez",
+      "address": "Spiezer Bucht, SPIEZ",
+      "dateLabel": "26.08.2027 - 28.08.2027",
+      "timeLabel": "",
+      "startIso": "2027-08-26T18:00:00+02:00",
+      "category": "Festival",
+      "genre": "Festival",
+      "badges": [
+        "Discounted Tickets"
+      ],
+      "imageURL": "https://starzone.ch/thumb/NzgyMWMzZjk2NzFjYzVkN2Q4MzFjOTQ3YzdkMDUzMWZfZGM3ODAzZDY1NzQ3ZTJmZWY2NWVkMWEwOGQwNTE4MzUuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/seaside-festival-2027",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Seaside Festival 2027 findet am 26.08.2027 - 28.08.2027 in Spiezer Bucht, SPIEZ statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-summerdays-festival-2027",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "SummerDays Festival 2027",
+      "artist": "SummerDays Festival 2027",
+      "venue": "Quaianlagen",
+      "city": "Arbon",
+      "address": "Quaianlagen, ARBON",
+      "dateLabel": "27.08.2027 - 28.08.2027",
+      "timeLabel": "",
+      "startIso": "2027-08-27T18:00:00+02:00",
+      "category": "Festival",
+      "genre": "Festival",
+      "badges": [
+        "Discounted Tickets"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ZDM2NTUzYjIxMWQzNmNkYjBhMzUwMTE5ZTIxOWQ5ZDFfNjdmODVjNzUxMjkyMDU4ZGY0OGFkNjM1ZmNjOWQ2MTMuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/summerdays-festival-2027",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "SummerDays Festival 2027 findet am 27.08.2027 - 28.08.2027 in Quaianlagen, ARBON statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-the-music-of-queen-live-2026",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "The Music of QUEEN - Live 2026/2027",
+      "artist": "The Music of QUEEN - Live 2026/2027",
+      "venue": "Mehrere Veranstaltungsorte",
+      "city": "Schweiz",
+      "address": "Mehrere Veranstaltungsorte",
+      "dateLabel": "14.12.2026 - 21.11.2027",
+      "timeLabel": "",
+      "startIso": "2026-12-14T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/YmE3MzVhNmI5MzViODdiYzFhNzMxNjhmNGZhZWJiMGZfYWEwZDViOTc2MDRhMjE4ZGU3Zjg3NGZjMzQ3MWM2NDUuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/the-music-of-queen-live-2026",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "The Music of QUEEN - Live 2026/2027 findet am 14.12.2026 - 21.11.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-piledriver",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Piledriver",
+      "artist": "Piledriver",
+      "venue": "Kulturfabrik Kofmehl",
+      "city": "Solothurn",
+      "address": "Kulturfabrik Kofmehl, SOLOTHURN",
+      "dateLabel": "14.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-14T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/OWQ5MTI0NTg5ODQxYTgyNWUwNjNmNDBjNTZiODYzOGFfYmNmMzdhOWNiMzM2ZTEyYzNiY2VmNTkwZjgzNzEyMWUuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/piledriver",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Piledriver findet am 14.12.2026 in Kulturfabrik Kofmehl, SOLOTHURN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-rockballaden-bei-kerzenschein",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Rockballaden bei Kerzenschein",
+      "artist": "Rockballaden bei Kerzenschein",
+      "venue": "Forum St. Katharinen",
+      "city": "St. Gallen",
+      "address": "Forum St. Katharinen, ST. GALLEN",
+      "dateLabel": "14.12.2026 - 22.03.2027",
+      "timeLabel": "",
+      "startIso": "2026-12-14T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ZjViNmJmNzk0NmYzMWMxMzFjYWZiMWJkNTQ1NjI0OGVfMjhjZWE4NjcyMWY2MDQxOTlhNjNmYzNjMzEyMzZiMjEuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/rockballaden-bei-kerzenschein",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Rockballaden bei Kerzenschein findet am 14.12.2026 - 22.03.2027 in Forum St. Katharinen, ST. GALLEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-nits",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Nits",
+      "artist": "Nits",
+      "venue": "Kaufleuten",
+      "city": "Zürich",
+      "address": "Kaufleuten, ZÜRICH",
+      "dateLabel": "14.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-14T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/N2ZiZjIzMGI3YjM5YTgxZjRlOWRlY2U5NmIwZTNiYzVfOGIxMDU1NWZjMTg4YzYzMzRlNDcwZmY5ODYzODkzNjcuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/nits",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Nits findet am 14.12.2026 in Kaufleuten, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-indochine",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Indochine",
+      "artist": "Indochine",
+      "venue": "Arena Genève",
+      "city": "Genève",
+      "address": "Arena Genève, GENÈVE",
+      "dateLabel": "15.12.2026 - 17.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-15T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/Yzg4YzQ1ZjM0OTg5NmIzMTdlMjYzY2JjNDM3ZDY5N2JfOTg5YjUwMTcxZmFhMGJmNjA0YzljMGQ5NDQwNmY4YWMuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/indochine",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Indochine findet am 15.12.2026 - 17.12.2026 in Arena Genève, GENÈVE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-veronica-fusaro-2",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Veronica Fusaro",
+      "artist": "Veronica Fusaro",
+      "venue": "Kaufleuten - Klubsaal",
+      "city": "Zürich",
+      "address": "Kaufleuten - Klubsaal, ZÜRICH",
+      "dateLabel": "15.12.2026 - 16.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-15T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/MzAwNmU4NzRjMmViMDE3YTE4ZWEzMDQzYmJiYjY4MDdfOTdmZjQxNjY3NTdjMWY3M2JiNzdmOWI3NjhlODE3MmYuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/veronica-fusaro-2",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Veronica Fusaro findet am 15.12.2026 - 16.12.2026 in Kaufleuten - Klubsaal, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-max-barskih",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Max Barskih",
+      "artist": "Max Barskih",
+      "venue": "X-TRA",
+      "city": "Zürich",
+      "address": "X-TRA, ZÜRICH",
+      "dateLabel": "15.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-15T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/Njc0YTI4ZmM4OWMxYzk0NzEwYjA4ZjNiOGQ0NTg0OTBfNTY0Y2IzYjdiZmEzZjQ5MDViYTc4NGE1NGFjNzFjM2IuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/max-barskih",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Max Barskih findet am 15.12.2026 in X-TRA, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-steve-n-seagulls",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Steve' N' Seagulls",
+      "artist": "Steve' N' Seagulls",
+      "venue": "Kulturfabrik Kofmehl",
+      "city": "Solothurn",
+      "address": "Kulturfabrik Kofmehl, SOLOTHURN",
+      "dateLabel": "16.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-16T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/YzQ0MzE2ZjRkNmU2YWViMmMzODg0N2MwYjlhMTkxMTZfMWY3MWFmYjA4ZTk1NTkzNmU4ZTNmN2FhMWE5ZWYyOWMuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/steve-n-seagulls",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Steve' N' Seagulls findet am 16.12.2026 in Kulturfabrik Kofmehl, SOLOTHURN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-eliane-magic-christmas-2026",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Eliane - Magic Christmas 2026",
+      "artist": "Eliane - Magic Christmas 2026",
+      "venue": "Mehrere Veranstaltungsorte",
+      "city": "Schweiz",
+      "address": "Mehrere Veranstaltungsorte",
+      "dateLabel": "16.12.2026 - 23.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-16T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/Mjk3NDc0ZGRkMTE4ODdjMGY1ZDgxMDIyY2NhODM2YTFfY2Q3YzJkNzk1ZGYwYzljNGI5NDA5ZTFmMzM2ZGZlNTYuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/eliane-magic-christmas-2026",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Eliane - Magic Christmas 2026 findet am 16.12.2026 - 23.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-lynda-lemay-and-jean-felix-lalanne",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Lynda Lemay & Jean-Félix Lalanne",
+      "artist": "Lynda Lemay & Jean-Félix Lalanne",
+      "venue": "Salle de l'Alhambra",
+      "city": "Genève",
+      "address": "Salle de l'Alhambra, GENÈVE",
+      "dateLabel": "16.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-16T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/N2FhMTRlZjE5N2QwZjhjNTIxMmVjMWQ0NDNlMTJlZGRfYzYwNzA0Yzg5MjFhNDg0ZDg0ODI0N2U5YTdhNTJkM2IuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/lynda-lemay-and-jean-felix-lalanne",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Lynda Lemay & Jean-Félix Lalanne findet am 16.12.2026 in Salle de l'Alhambra, GENÈVE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 const STORAGE_KEY = "starzone_web_state_v1";
 const SAVED_ARTICLES_KEY = "starzone_web_saved_articles_v1";
+const SAVED_EVENTS_KEY = "starzone_web_saved_events_v1";
+const FABRIC_FEED_URL = "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json";
 
 function defaultAppState() {
   return {
@@ -100,6 +102,28 @@ let festivalFilter = "Alle";
 let festivalSearch = "";
 let activeModalArticleId = null;
 
+// Events state (MS Fabric EventData-Feed.json + starzone.ch/de/page/events)
+let allEvents = [];
+let savedEventIds = loadSavedEvents();
+let eventBenefitFilter = "Alle Tickets";
+let eventSearch = "";
+let eventMonthFilter = "Alle";
+let eventCategoryFilter = "Alle";
+let eventCityFilter = "Alle";
+let activeModalEventId = null;
+
+function loadSavedEvents() {
+  try {
+    const raw = localStorage.getItem(SAVED_EVENTS_KEY);
+    if (raw) return new Set(JSON.parse(raw));
+  } catch (_) {}
+  return new Set();
+}
+
+function saveEventBookmarks() {
+  try { localStorage.setItem(SAVED_EVENTS_KEY, JSON.stringify([...savedEventIds])); } catch (_) {}
+}
+
 function loadState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -197,6 +221,381 @@ function updateHeaderStats() {
   const weatherIcon = document.getElementById("weather-icon");
   weatherBtn.classList.toggle("alert-active", state.weatherAlert);
   weatherIcon.textContent = state.weatherAlert ? "⛈️" : "☀️";
+}
+
+// ==================== Events Section (MS Fabric + starzone.ch) ====================
+function parseFlexibleJsonRecords(raw) {
+  const stripped = (raw || "").trim();
+  if (!stripped) return [];
+  try {
+    const parsed = JSON.parse(stripped);
+    if (Array.isArray(parsed)) return parsed.filter((x) => x && typeof x === "object");
+    if (parsed && typeof parsed === "object") {
+      for (const k of ["events", "items", "data", "value"]) {
+        if (Array.isArray(parsed[k])) return parsed[k].filter((x) => x && typeof x === "object");
+      }
+      return [parsed];
+    }
+  } catch (_) {}
+  const list = [];
+  for (const line of stripped.split(/\r?\n/)) {
+    const t = line.trim();
+    if (!t) continue;
+    try {
+      const obj = JSON.parse(t);
+      if (obj && typeof obj === "object") list.push(obj);
+    } catch (_) {}
+  }
+  return list;
+}
+
+function formatSwissDateFromIso(iso) {
+  const m = String(iso || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
+  return m ? `${m[3]}.${m[2]}.${m[1]}` : "";
+}
+
+function htmlToParagraphs(raw) {
+  if (!raw) return [];
+  return String(raw)
+    .split(/(?:<br\s*\/?>\s*){2,}/i)
+    .map((chunk) =>
+      chunk
+        .replace(/<br\s*\/?>/gi, "\n")
+        .replace(/<[^>]+>/g, " ")
+        .split("\n")
+        .map((l) => l.replace(/\s+/g, " ").trim())
+        .filter(Boolean)
+        .join("\n")
+    )
+    .filter(Boolean);
+}
+
+function normalizeFabricRecord(rec) {
+  const eventId = String(rec.eventId || rec.esId || rec.tdlEventId || Math.random());
+  const cityRaw = String(rec.eventCity || "").trim();
+  const city = cityRaw ? cityRaw.toLowerCase().replace(/(^|\s|-)\S/g, (c) => c.toUpperCase()) : "Schweiz";
+  const street = String(rec.eventStreet || "").trim();
+  const zip = String(rec.eventZip || "").trim();
+  const address = [street, `${zip} ${city}`.trim()].filter(Boolean).join(", ");
+  const isoStart = rec.eventDateIso8601 || rec.dateRangeStart || rec.eventDate || "";
+  const dStart = formatSwissDateFromIso(rec.dateRangeStart || isoStart);
+  const dEnd = formatSwissDateFromIso(rec.dateRangeEnd || "");
+  const dateLabel = !dEnd || dEnd === dStart ? dStart || "Demnächst" : `${dStart} – ${dEnd}`;
+  const minP = rec.minPrice ?? rec.eventminPrice ?? null;
+  const maxP = rec.maxPrice ?? rec.eventmaxPrice ?? null;
+  const priceCategories = String(rec.priceCategories || "")
+    .split(";")
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const badges = ["MS Fabric Feed"];
+  if (rec.ticketdirect) badges.push("Priority Tickets");
+  if (rec.fanticket) badges.push("Fanticket");
+  const ratingVal = rec.artistRating ? parseFloat(String(rec.artistRating).replace(",", ".")) : null;
+  return {
+    id: `fabric-${eventId}`,
+    source: "msFabric",
+    isHighlight: true,
+    title: String(rec.eventName || rec.esName || "Veranstaltung").trim(),
+    artist: String(rec.esName || rec.artists || "").trim(),
+    venue: String(rec.eventVenue || "").trim(),
+    city,
+    address,
+    dateLabel,
+    timeLabel: String(rec.eventTime || "").slice(0, 5),
+    startIso: isoStart,
+    category: String(rec.mdmMainCategory || "Kultur").trim(),
+    genre: String(rec.esCategories || "Event").trim(),
+    badges,
+    imageURL: rec.fanticketImage || rec.esPictureBig || rec.esPicture || "",
+    ticketURL: rec.eventEvoLink || rec.eventLink || rec.esLink || "https://starzone.ch/de/page/events",
+    minPrice: typeof minP === "number" ? minP : null,
+    maxPrice: typeof maxP === "number" ? maxP : null,
+    priceCategories,
+    rating: Number.isFinite(ratingVal) ? ratingVal : null,
+    ratingCount: Number(rec.numberArtistRatings || 0),
+    promoter: String(rec["mdmPromoter Name"] || "").trim(),
+    paragraphs: htmlToParagraphs(rec.esText || ""),
+  };
+}
+
+function formatCountdown(isoStr) {
+  if (!isoStr) return null;
+  const target = new Date(isoStr);
+  if (Number.isNaN(target.getTime())) return null;
+  const diffMs = target.getTime() - Date.now();
+  if (diffMs <= 0) return "Läuft aktuell / Heute";
+  const totalMin = Math.floor(diffMs / 60000);
+  const days = Math.floor(totalMin / 1440);
+  const hours = Math.floor((totalMin % 1440) / 60);
+  const mins = totalMin % 60;
+  return `${days}T : ${String(hours).padStart(2, "0")}Std : ${String(mins).padStart(2, "0")}Min`;
+}
+
+function getMonthKey(ev) {
+  const m = String(ev.startIso || "").match(/^(\d{4})-(\d{2})/);
+  if (!m) return null;
+  const monthNames = ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+  const idx = parseInt(m[2], 10) - 1;
+  return `${monthNames[idx] || m[2]} ${m[1]}`;
+}
+
+async function loadEventsContent(showLiveToast = false) {
+  let bundled = [];
+  try {
+    const resp = await fetch("data/events_feed.json", { cache: "no-cache" });
+    if (resp.ok) {
+      const payload = await resp.json();
+      bundled = payload.events || [];
+    }
+  } catch (err) {
+    console.warn("Bundled events_feed.json nicht geladen:", err);
+  }
+
+  let liveFabric = [];
+  let liveOk = false;
+  try {
+    const fResp = await fetch(FABRIC_FEED_URL, { cache: "no-cache" });
+    if (fResp.ok) {
+      const raw = await fResp.text();
+      liveFabric = parseFlexibleJsonRecords(raw).map(normalizeFabricRecord);
+      liveOk = liveFabric.length > 0;
+    }
+  } catch (err) {
+    console.warn("Live MS Fabric Feed Fallback auf Cache:", err);
+  }
+
+  const nonFabricBundled = bundled.filter((e) => e.source !== "msFabric");
+  const fabricEvents = liveOk ? liveFabric : bundled.filter((e) => e.source === "msFabric");
+  allEvents = [...fabricEvents, ...nonFabricBundled];
+
+  const badge = document.getElementById("events-fabric-badge");
+  if (badge) {
+    badge.textContent = liveOk
+      ? `MS Fabric Live · ${fabricEvents.length} Event${fabricEvents.length === 1 ? "" : "s"}`
+      : `MS Fabric Cache · ${fabricEvents.length} Event${fabricEvents.length === 1 ? "" : "s"}`;
+  }
+  if (showLiveToast) {
+    showToast("Events aktualisiert", `${fabricEvents.length} Live-Event(s) aus EventData-Feed.json + ${nonFabricBundled.length} starzone Events.`);
+  }
+  populateEventSelects();
+  renderEvents();
+}
+
+function populateEventSelects() {
+  const months = [...new Set(allEvents.map(getMonthKey).filter(Boolean))];
+  const cats = [...new Set(allEvents.map((e) => e.category).filter(Boolean))].sort();
+  const cities = [...new Set(allEvents.map((e) => e.city).filter(Boolean))].sort();
+
+  const fill = (id, label, items, current) => {
+    const sel = document.getElementById(id);
+    if (!sel) return;
+    sel.innerHTML = `<option value="Alle">${label}</option>` + items.map((v) => `<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`).join("");
+    sel.value = items.includes(current) ? current : "Alle";
+  };
+  fill("events-month-select", "Alle Daten", months, eventMonthFilter);
+  fill("events-category-select", "Alle Kategorien", cats, eventCategoryFilter);
+  fill("events-city-select", "Alle Städte", cities, eventCityFilter);
+}
+
+function eventBadgeClass(b) {
+  if (b === "MS Fabric Feed") return "pill-red";
+  if (b.includes("Discounted")) return "pill-red-soft";
+  if (b.includes("Hospitality")) return "pill-orange-soft";
+  if (b.includes("Priority")) return "pill-teal";
+  return "pill-muted";
+}
+
+function renderEvents() {
+  const highlightsStrip = document.getElementById("events-highlights-strip");
+  const highlights = allEvents.filter((e) => e.isHighlight).slice(0, 8);
+  highlightsStrip.innerHTML = highlights
+    .map((ev) => {
+      const cd = formatCountdown(ev.startIso);
+      const saved = savedEventIds.has(ev.id);
+      return `
+        <article class="event-highlight-card ${ev.source === "msFabric" ? "fabric-featured" : ""}" data-open-event="${escapeHtml(ev.id)}">
+          <div class="event-img-square">
+            <img src="${escapeHtml(ev.imageURL)}" alt="${escapeHtml(ev.title)}" loading="lazy" onerror="this.src='assets/festival_mainstage.jpg'" />
+            <button class="bookmark-fab ${saved ? "saved" : ""}" data-bookmark-event="${escapeHtml(ev.id)}" title="Event merken">🔖</button>
+          </div>
+          <div class="event-card-content">
+            <div class="pill-row">
+              ${(ev.badges || []).slice(0, 2).map((b) => `<span class="pill ${eventBadgeClass(b)}">${escapeHtml(b)}</span>`).join("")}
+            </div>
+            <div class="event-card-date">📅 ${escapeHtml(ev.dateLabel)}${ev.timeLabel ? ` · ${escapeHtml(ev.timeLabel)}` : ""}</div>
+            <h3 class="event-card-title">${escapeHtml(ev.title)}</h3>
+            <div class="event-card-loc">📍 ${escapeHtml([ev.venue, ev.city].filter(Boolean).join(", "))}</div>
+            ${cd ? `<div class="event-countdown">Veranstaltung startet in:<strong>${escapeHtml(cd)}</strong></div>` : ""}
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+
+  const benefitFilters = ["Alle Tickets", "MS Fabric Feed", "Discounted Tickets", "Hospitality Tickets", "Priority Tickets", "Gemerkt"];
+  const pillsEl = document.getElementById("events-benefit-pills");
+  pillsEl.innerHTML = benefitFilters
+    .map((f) => {
+      const count =
+        f === "Alle Tickets"
+          ? allEvents.length
+          : f === "Gemerkt"
+          ? savedEventIds.size
+          : allEvents.filter((e) => (e.badges || []).includes(f) || (f === "MS Fabric Feed" && e.source === "msFabric")).length;
+      const icon = f === "Gemerkt" ? "🔖 " : "";
+      return `<button class="filter-pill ${eventBenefitFilter === f ? "active" : ""}" data-event-benefit="${escapeHtml(f)}">${icon}${escapeHtml(f)} <span class="count">${count}</span></button>`;
+    })
+    .join("");
+  pillsEl.querySelectorAll("[data-event-benefit]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      eventBenefitFilter = btn.dataset.eventBenefit;
+      renderEvents();
+    });
+  });
+
+  const q = eventSearch.trim().toLowerCase();
+  const filtered = allEvents.filter((ev) => {
+    if (eventBenefitFilter === "Gemerkt" && !savedEventIds.has(ev.id)) return false;
+    if (eventBenefitFilter !== "Alle Tickets" && eventBenefitFilter !== "Gemerkt") {
+      const hasBadge = (ev.badges || []).includes(eventBenefitFilter) || (eventBenefitFilter === "MS Fabric Feed" && ev.source === "msFabric");
+      if (!hasBadge) return false;
+    }
+    if (eventMonthFilter !== "Alle" && getMonthKey(ev) !== eventMonthFilter) return false;
+    if (eventCategoryFilter !== "Alle" && ev.category !== eventCategoryFilter) return false;
+    if (eventCityFilter !== "Alle" && ev.city !== eventCityFilter) return false;
+    if (q) {
+      const hay = `${ev.title} ${ev.artist} ${ev.venue} ${ev.city} ${ev.category} ${ev.genre}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  document.getElementById("events-count-label").textContent = `${filtered.length} von ${allEvents.length} Veranstaltungen`;
+  const gridEl = document.getElementById("events-grid");
+  const emptyEl = document.getElementById("events-empty");
+
+  if (filtered.length === 0) {
+    gridEl.innerHTML = "";
+    emptyEl.classList.remove("hidden");
+  } else {
+    emptyEl.classList.add("hidden");
+    gridEl.innerHTML = filtered
+      .map((ev) => {
+        const saved = savedEventIds.has(ev.id);
+        const cd = formatCountdown(ev.startIso);
+        const priceTxt = ev.minPrice != null ? `ab CHF ${ev.minPrice.toFixed(2)}` : "starzone Vorteile";
+        return `
+          <article class="article-card ${ev.source === "msFabric" ? "tier-card" : ""}" style="margin-bottom:0;" data-open-event="${escapeHtml(ev.id)}">
+            <div class="article-thumb-wrap">
+              <img src="${escapeHtml(ev.imageURL)}" alt="${escapeHtml(ev.title)}" loading="lazy" onerror="this.src='assets/festival_mainstage.jpg'" />
+              <button class="bookmark-fab ${saved ? "saved" : ""}" data-bookmark-event="${escapeHtml(ev.id)}" title="Event merken">🔖</button>
+            </div>
+            <div class="article-card-body">
+              <div class="pill-row">
+                ${(ev.badges || []).slice(0, 2).map((b) => `<span class="pill ${eventBadgeClass(b)}">${escapeHtml(b)}</span>`).join("")}
+                ${ev.rating ? `<span class="pill pill-muted">★ ${ev.rating.toFixed(1)} (${ev.ratingCount})</span>` : ""}
+              </div>
+              <div class="event-card-date">📅 ${escapeHtml(ev.dateLabel)}${ev.timeLabel ? ` · ${escapeHtml(ev.timeLabel)} Uhr` : ""}</div>
+              <h3>${escapeHtml(ev.title)}</h3>
+              <div class="event-card-loc">📍 ${escapeHtml([ev.venue, ev.city].filter(Boolean).join(", "))}</div>
+              ${cd ? `<div class="event-countdown">Startet in: <strong>${escapeHtml(cd)}</strong></div>` : ""}
+              <div class="event-price-row">
+                <span class="price-tag">${escapeHtml(priceTxt)}</span>
+                <span class="read-more-link">Tickets &amp; Details →</span>
+              </div>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
+  document.querySelectorAll("[data-bookmark-event]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleEventBookmark(btn.dataset.bookmarkEvent);
+    });
+  });
+  document.querySelectorAll("[data-open-event]").forEach((card) => {
+    card.addEventListener("click", () => openEventModal(card.dataset.openEvent));
+  });
+}
+
+function toggleEventBookmark(eventId) {
+  if (savedEventIds.has(eventId)) {
+    savedEventIds.delete(eventId);
+    showToast("Events", "Aus deiner Merkliste entfernt.");
+  } else {
+    savedEventIds.add(eventId);
+    showToast("Event gemerkt", "In deiner Event-Merkliste gespeichert.");
+  }
+  saveEventBookmarks();
+  renderEvents();
+  if (activeModalEventId === eventId) updateModalBookmarkBtn();
+}
+
+function openEventModal(eventId) {
+  const ev = allEvents.find((e) => e.id === eventId);
+  if (!ev) return;
+  activeModalArticleId = null;
+  activeModalEventId = ev.id;
+  updateModalBookmarkBtn();
+
+  const cd = formatCountdown(ev.startIso);
+  const priceSummary =
+    ev.minPrice != null && ev.maxPrice != null
+      ? `CHF ${ev.minPrice.toFixed(2)} – ${ev.maxPrice.toFixed(2)}`
+      : ev.minPrice != null
+      ? `ab CHF ${ev.minPrice.toFixed(2)}`
+      : "Siehe Ticketpartner";
+
+  document.getElementById("article-modal-body").innerHTML = `
+    <img class="article-modal-hero" src="${escapeHtml(ev.imageURL)}" alt="${escapeHtml(ev.title)}" onerror="this.src='assets/festival_mainstage.jpg'" />
+    <div class="pill-row">
+      ${(ev.badges || []).map((b) => `<span class="pill ${eventBadgeClass(b)}">${escapeHtml(b)}</span>`).join("")}
+      <span class="pill pill-muted">${escapeHtml(ev.category)}${ev.genre && ev.genre !== ev.category ? ` · ${escapeHtml(ev.genre)}` : ""}</span>
+      ${ev.rating ? `<span class="pill pill-orange-soft">★ ${ev.rating.toFixed(1)} (${ev.ratingCount} Bewertungen)</span>` : ""}
+    </div>
+    <h2 id="modal-article-title">${escapeHtml(ev.title)}</h2>
+    ${cd ? `<div class="event-countdown" style="margin:10px 0 14px;">Veranstaltung startet in:<strong>${escapeHtml(cd)}</strong></div>` : ""}
+
+    <div class="event-info-grid">
+      <div class="event-info-box"><small>Datum &amp; Zeit</small><strong>${escapeHtml(ev.dateLabel)}${ev.timeLabel ? ` · ${escapeHtml(ev.timeLabel)} Uhr` : ""}</strong></div>
+      <div class="event-info-box"><small>Location</small><strong>${escapeHtml(ev.venue || ev.city)}</strong></div>
+      <div class="event-info-box"><small>Adresse</small><strong>${escapeHtml(ev.address || ev.city)}</strong></div>
+      <div class="event-info-box"><small>Preisspanne</small><strong>${escapeHtml(priceSummary)}</strong></div>
+    </div>
+
+    ${
+      ev.priceCategories && ev.priceCategories.length
+        ? `<h3 style="margin:14px 0 6px;font-size:15px;">Preiskategorien</h3>
+           <div class="price-cats-grid">${ev.priceCategories.map((c) => `<span class="price-cat-chip">${escapeHtml(c)}</span>`).join("")}</div>`
+        : ""
+    }
+
+    <div class="article-body-blocks">
+      ${(ev.paragraphs || []).map((p) => `<p style="white-space:pre-line;">${escapeHtml(p)}</p>`).join("")}
+    </div>
+
+    ${ev.promoter ? `<p class="meta-muted" style="margin-top:8px;">Veranstalter: ${escapeHtml(ev.promoter)}</p>` : ""}
+
+    <div class="modal-cta-row">
+      <a class="btn btn-primary" href="${escapeHtml(ev.ticketURL)}" target="_blank" rel="noopener">Tickets sichern ↗</a>
+      <button class="btn btn-outline" id="modal-event-share-btn">Link kopieren</button>
+    </div>
+  `;
+
+  document.getElementById("modal-event-share-btn").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(ev.ticketURL);
+      showToast("Ticket-Link kopiert", ev.title);
+    } catch (_) {
+      showToast("Ticket-URL", ev.ticketURL);
+    }
+  });
+
+  document.getElementById("article-modal").classList.remove("hidden");
+  document.body.style.overflow = "hidden";
 }
 
 // ==================== Festivals Section ====================
@@ -357,7 +756,9 @@ function toggleArticleBookmark(articleId) {
 
 function updateModalBookmarkBtn() {
   const btn = document.getElementById("modal-bookmark-btn");
-  const saved = activeModalArticleId && savedArticleIds.has(activeModalArticleId);
+  const saved =
+    (activeModalArticleId && savedArticleIds.has(activeModalArticleId)) ||
+    (activeModalEventId && savedEventIds.has(activeModalEventId));
   btn.style.background = saved ? "var(--red)" : "var(--surface)";
   btn.style.color = saved ? "#fff" : "var(--ink)";
 }
@@ -365,6 +766,7 @@ function updateModalBookmarkBtn() {
 function openArticleModal(articleId) {
   const article = articles.find((a) => a.id === articleId);
   if (!article) return;
+  activeModalEventId = null;
   activeModalArticleId = article.id;
   updateModalBookmarkBtn();
 
@@ -405,6 +807,7 @@ function closeArticleModal() {
   document.getElementById("article-modal").classList.add("hidden");
   document.body.style.overflow = "";
   activeModalArticleId = null;
+  activeModalEventId = null;
 }
 
 // ==================== Map & Line-up ====================
@@ -914,8 +1317,26 @@ function bindEvents() {
   });
   document.querySelector(".brand-logo-link").addEventListener("click", (e) => {
     e.preventDefault();
-    switchTab("festivals");
+    switchTab("events");
   });
+
+  document.getElementById("events-refresh-btn").addEventListener("click", () => loadEventsContent(true));
+  const evSearchInput = document.getElementById("events-search");
+  const evClearBtn = document.getElementById("events-search-clear");
+  evSearchInput.addEventListener("input", () => {
+    eventSearch = evSearchInput.value;
+    evClearBtn.classList.toggle("hidden", !eventSearch);
+    renderEvents();
+  });
+  evClearBtn.addEventListener("click", () => {
+    eventSearch = "";
+    evSearchInput.value = "";
+    evClearBtn.classList.add("hidden");
+    renderEvents();
+  });
+  document.getElementById("events-month-select").addEventListener("change", (e) => { eventMonthFilter = e.target.value; renderEvents(); });
+  document.getElementById("events-category-select").addEventListener("change", (e) => { eventCategoryFilter = e.target.value; renderEvents(); });
+  document.getElementById("events-city-select").addEventListener("change", (e) => { eventCityFilter = e.target.value; renderEvents(); });
 
   document.getElementById("weather-toggle-btn").addEventListener("click", () => {
     state.weatherAlert = !state.weatherAlert;
@@ -1037,6 +1458,7 @@ function bindEvents() {
   document.getElementById("modal-close-btn").addEventListener("click", closeArticleModal);
   document.getElementById("modal-bookmark-btn").addEventListener("click", () => {
     if (activeModalArticleId) toggleArticleBookmark(activeModalArticleId);
+    if (activeModalEventId) toggleEventBookmark(activeModalEventId);
   });
   document.getElementById("article-modal").addEventListener("click", (e) => {
     if (e.target.id === "article-modal") closeArticleModal();
@@ -1054,4 +1476,10 @@ function bindEvents() {
 initStartupScreen();
 bindEvents();
 renderAll();
+loadEventsContent(false);
 loadFestivalsContent();
+setInterval(() => {
+  if (allEvents.length > 0 && document.getElementById("tab-events")?.classList.contains("active")) {
+    renderEvents();
+  }
+}, 60000);

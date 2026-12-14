@@ -1,0 +1,38 @@
+name: Sync MS Fabric Events Feed
+
+on:
+  schedule:
+    # Jeden Morgen um 06:00 UTC automatisch synchronisieren
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-events:
+    name: Update events_feed.json from MS Fabric & starzone.ch
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Events aus EventData-Feed.json & starzone.ch laden
+        run: python scripts/fetch_starzone_events.py
+
+      - name: Änderungen committen (falls vorhanden)
+        run: |
+          if git diff --quiet starzone/Data/events_feed.json web/data/events_feed.json; then
+            echo "Keine Änderungen im Events-Feed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add starzone/Data/events_feed.json web/data/events_feed.json
+          git commit -m "chore: sync MS Fabric EventData-Feed.json and starzone events"
+          git push origin main
