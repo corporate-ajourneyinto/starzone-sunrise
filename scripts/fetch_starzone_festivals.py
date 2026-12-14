@@ -22,7 +22,11 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "Accept-Language": "de-CH,de;q=0.9,en;q=0.8",
 }
-OUTPUT_PATH = Path(__file__).resolve().parent.parent / "starzone" / "Data" / "festivals_content.json"
+ROOT_DIR = Path(__file__).resolve().parent.parent
+OUTPUT_PATHS = [
+    ROOT_DIR / "starzone" / "Data" / "festivals_content.json",
+    ROOT_DIR / "web" / "data" / "festivals_content.json",
+]
 
 
 def fetch_html(url: str) -> str:
@@ -290,9 +294,11 @@ def main() -> None:
         "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "articles": articles,
     }
-    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Gespeichert ({len(articles)} Artikel): {OUTPUT_PATH}")
+    serialized = json.dumps(payload, ensure_ascii=False, indent=2)
+    for out_path in OUTPUT_PATHS:
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(serialized, encoding="utf-8")
+        print(f"Gespeichert ({len(articles)} Artikel): {out_path}")
 
 
 if __name__ == "__main__":

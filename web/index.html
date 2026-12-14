@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>starzone presented by Sunrise — Festival Companion & Festivals</title>
+  <meta name="description" content="starzone presented by Sunrise: Aktuelle Festival- & Konzert-News, interaktive Geländekarte, Line-up, Quests, Community & Cashless Wallet." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated Startup Screen (matches iOS StarzoneStartupView) -->
+  <div id="startup-screen" class="startup-screen" role="dialog" aria-label="starzone Startup Screen">
+    <div class="startup-glow"></div>
+    <div class="startup-ring ring-1"></div>
+    <div class="startup-ring ring-2"></div>
+
+    <div class="startup-sparkles" aria-hidden="true">
+      <svg class="sparkle sp-1" viewBox="0 0 24 24"><path d="M12 0 Q14 10 24 12 Q14 14 12 24 Q10 14 0 12 Q10 10 12 0Z"/></svg>
+      <svg class="sparkle sp-2" viewBox="0 0 24 24"><path d="M12 0 Q14 10 24 12 Q14 14 12 24 Q10 14 0 12 Q10 10 12 0Z"/></svg>
+      <svg class="sparkle sp-3" viewBox="0 0 24 24"><path d="M12 0 Q14 10 24 12 Q14 14 12 24 Q10 14 0 12 Q10 10 12 0Z"/></svg>
+      <svg class="sparkle sp-4" viewBox="0 0 24 24"><path d="M12 0 Q14 10 24 12 Q14 14 12 24 Q10 14 0 12 Q10 10 12 0Z"/></svg>
+      <svg class="sparkle sp-5" viewBox="0 0 24 24"><path d="M12 0 Q14 10 24 12 Q14 14 12 24 Q10 14 0 12 Q10 10 12 0Z"/></svg>
+    </div>
+
+    <div class="startup-content">
+      <div class="startup-logo-wrap">
+        <img src="assets/starzone_header_logo.png" alt="starzone presented by Sunrise" class="startup-logo" />
+        <div class="startup-shimmer"></div>
+      </div>
+
+      <div class="startup-equalizer" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="startup-tagline">
+        <span class="startup-pill">LIVE · FESTIVAL 2026</span>
+        <p>Dein Festival Companion</p>
+      </div>
+    </div>
+    <span class="startup-skip-hint">Tippen zum Überspringen</span>
+  </div>
+
+  <!-- Push Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Unified Left-Aligned Brand Header -->
+  <header class="brand-header">
+    <div class="header-inner">
+      <a href="#festivals" class="brand-logo-link" data-nav="festivals" aria-label="starzone presented by Sunrise Startseite">
+        <img src="assets/starzone_header_logo.png" alt="starzone presented by Sunrise" class="brand-logo" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Hauptnavigation">
+        <button class="nav-pill active" data-tab="festivals">Festivals</button>
+        <button class="nav-pill" data-tab="map">Karte &amp; Line-up</button>
+        <button class="nav-pill" data-tab="quests">Quests</button>
+        <button class="nav-pill" data-tab="community">Community</button>
+        <button class="nav-pill" data-tab="wallet">Wallet</button>
+      </nav>
+
+      <div class="header-actions">
+        <div class="status-chip" id="header-status-chip" title="Dein aktuelles Level und Coins">
+          Lv. 5 · 195 Coins
+        </div>
+        <button class="icon-btn" id="weather-toggle-btn" title="Wetter-Alert umschalten" aria-label="Wetter-Alert umschalten">
+          <span id="weather-icon">☀️</span>
+        </button>
+        <button class="icon-btn" id="replay-splash-btn" title="Startup-Animation abspielen" aria-label="Startup-Animation abspielen">
+          ✨
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Shell -->
+  <main id="app-main" class="app-main">
+    <!-- TAB 1: FESTIVALS -->
+    <section id="tab-festivals" class="tab-panel active" aria-labelledby="festivals-heading">
+      <div class="section-intro">
+        <div>
+          <span class="eyebrow">STARZONE MAGAZIN · KONZERTE &amp; FESTIVALS</span>
+          <h1 id="festivals-heading">Festivals &amp; Live-News</h1>
+        </div>
+        <span class="meta-muted" id="festivals-updated-label">Lädt Inhalte…</span>
+      </div>
+
+      <div class="controls-bar">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input id="festival-search" type="search" placeholder="Festivals, Acts oder Städte suchen…" autocomplete="off" />
+          <button id="festival-search-clear" class="search-clear hidden" aria-label="Suche leeren">✕</button>
+        </div>
+
+        <div class="filter-pills" id="festival-filter-pills" role="tablist" aria-label="Themenfilter"></div>
+      </div>
+
+      <div id="festival-hero-slot"></div>
+      <div id="festival-grid" class="editorial-grid"></div>
+      <div id="festival-empty" class="empty-card hidden">
+        <div class="empty-icon">🎤</div>
+        <h3>Keine Treffer gefunden</h3>
+        <p id="festival-empty-text">Passe deinen Suchbegriff oder den Themen-Filter an.</p>
+      </div>
+    </section>
+
+    <!-- TAB 2: KARTE & LINE-UP -->
+    <section id="tab-map" class="tab-panel" aria-labelledby="map-heading">
+      <div class="hero-banner">
+        <img src="assets/festival_mainstage.jpg" alt="starzone Hauptbühne" class="hero-banner-img" />
+        <div class="hero-banner-overlay">
+          <div class="pill-row">
+            <span class="pill pill-red">LIVE · FESTIVAL 2026</span>
+            <span class="pill pill-light" id="map-hero-stats">Lv. 5 · 195 Coins</span>
+          </div>
+          <h1 id="map-heading">starzone Festival Companion</h1>
+          <p>Live-Auslastung, Crowd-Heatmap, My Schedule &amp; Crew-Navigation</p>
+        </div>
+      </div>
+
+      <div class="two-col-layout">
+        <!-- Interactive Map Card -->
+        <div class="card map-card">
+          <div class="card-head">
+            <div>
+              <h2>Interaktive Geländekarte</h2>
+              <p class="subtext">Klicke auf Bühnen oder Service-POIs für Live-Daten &amp; Check-in</p>
+            </div>
+            <span class="pill pill-teal">Offline-fähig</span>
+          </div>
+
+          <div class="map-toggles">
+            <button class="toggle-chip active" data-map-toggle="heatmap">🔥 Heatmap</button>
+            <button class="toggle-chip" data-map-toggle="accessible">♿ Barrierefrei</button>
+            <button class="toggle-chip active" data-map-toggle="friends">👥 Friend Finder</button>
+            <button class="toggle-chip active" data-map-toggle="pins">📍 Auto &amp; Zelt</button>
+          </div>
+
+          <div id="festival-map-canvas" class="festival-map-canvas" aria-label="Interaktive Geländekarte"></div>
+
+          <div class="secret-unlock-row">
+            <input id="secret-stage-input" type="text" placeholder="Secret-Stage-Code (Tipp: STARZONE26 oder WALD)" />
+            <button id="secret-stage-btn" class="btn btn-primary btn-sm">Freischalten</button>
+          </div>
+        </div>
+
+        <!-- Stage & POI Detail Card -->
+        <div class="stack-col">
+          <div id="stage-detail-card" class="card"></div>
+          <div id="poi-list-card" class="card"></div>
+        </div>
+      </div>
+
+      <!-- Line-up & My Schedule -->
+      <div class="card">
+        <div class="card-head wrap">
+          <div>
+            <h2>Line-up &amp; My Schedule</h2>
+            <p class="subtext">Markiere Acts mit ♥ für deinen persönlichen Festival-Zeitplan</p>
+          </div>
+          <div class="lineup-filters" id="lineup-day-filters"></div>
+        </div>
+        <div id="lineup-list" class="lineup-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: QUESTS & SPIELE -->
+    <section id="tab-quests" class="tab-panel" aria-labelledby="quests-heading">
+      <div class="card tier-card" id="player-profile-card"></div>
+
+      <div class="two-col-layout">
+        <div class="card">
+          <div class="card-head wrap">
+            <div>
+              <h2 id="quests-heading">Aktive Quests</h2>
+              <p class="subtext">Sammle XP, Coins &amp; Festival-Badges</p>
+            </div>
+            <div class="filter-pills" id="quest-category-filters"></div>
+          </div>
+          <div id="quests-list" class="stack-list"></div>
+        </div>
+
+        <div class="stack-col">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>3×3 Festival-Bingo</h2>
+                <p class="subtext">Tippe erlebte Festival-Momente an (+150 XP pro Reihe)</p>
+              </div>
+              <span class="pill pill-red" id="bingo-rows-badge">0 Reihen</span>
+            </div>
+            <div id="bingo-grid" class="bingo-grid"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>AR-Schnitzeljagd</h2>
+                <p class="subtext">Gib gefundene Codewörter vom Gelände ein (z. B. LICHTUNG, BASILIKUM)</p>
+              </div>
+            </div>
+            <div class="secret-unlock-row">
+              <input id="ar-code-input" type="text" placeholder="Codewort eingeben…" />
+              <button id="ar-code-btn" class="btn btn-primary btn-sm">Einlösen</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: COMMUNITY -->
+    <section id="tab-community" class="tab-panel" aria-labelledby="community-heading">
+      <div class="two-col-layout">
+        <div class="stack-col">
+          <div class="card">
+            <h2 id="community-heading">Vibe-Check teilen (+35 XP)</h2>
+            <div class="composer-form">
+              <select id="post-stage-select"></select>
+              <textarea id="post-text-input" rows="3" placeholder="Wie ist die Stimmung gerade vor der Bühne?"></textarea>
+              <button id="post-submit-btn" class="btn btn-primary">Auf Social Wall posten</button>
+            </div>
+          </div>
+
+          <div id="social-wall-list" class="stack-list"></div>
+        </div>
+
+        <div class="stack-col">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Deine Festival-Crew</h2>
+                <p class="subtext">Live-Standorte auf der Karte &amp; Buddy-QR</p>
+              </div>
+              <button id="open-buddy-qr-btn" class="btn btn-outline btn-sm">Buddy-QR</button>
+            </div>
+
+            <label class="switch-row">
+              <span>👻 Ghost-Modus (eigenen Standort verbergen)</span>
+              <input type="checkbox" id="ghost-mode-toggle" />
+            </label>
+
+            <div id="crew-list" class="stack-list mt-12"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: WALLET & VOTINGS -->
+    <section id="tab-wallet" class="tab-panel" aria-labelledby="wallet-heading">
+      <div class="card tier-card" id="wallet-balance-card"></div>
+
+      <div class="two-col-layout">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2 id="wallet-heading">QR-Tickets &amp; Coupons</h2>
+              <p class="subtext">Klicke auf einen Pass für die Vollbild-Scan-Ansicht</p>
+            </div>
+          </div>
+          <div id="wallet-passes-list" class="stack-list"></div>
+        </div>
+
+        <div class="stack-col">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Live-Votings</h2>
+                <p class="subtext">Stimme direkt für die nächste Zugabe &amp; Stage-Show ab</p>
+              </div>
+            </div>
+            <div id="voting-list" class="stack-list"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Coin-Prämien-Shop</h2>
+                <p class="subtext">Löse deine gesammelten Festival-Coins ein</p>
+              </div>
+            </div>
+            <div id="rewards-shop-list" class="stack-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer (includes App Store Support & Privacy Links) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>starzone presented by Sunrise</strong> — Festival Companion Web &amp; iOS
+      </div>
+      <div class="footer-links">
+        <a href="https://starzone.ch/de" target="_blank" rel="noopener">starzone.ch</a>
+        <a href="https://www.sunrise.ch/de/rewards/this-is-moments/" target="_blank" rel="noopener">Sunrise Moments</a>
+        <button class="text-link" id="open-privacy-btn">Datenschutz &amp; Support</button>
+        <button class="text-link" id="reset-demo-btn">Demo zurücksetzen</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Tab Bar -->
+  <nav class="mobile-tabbar" aria-label="Mobile Navigation">
+    <button class="mobile-tab active" data-tab="festivals"><span>🎤</span><small>Festivals</small></button>
+    <button class="mobile-tab" data-tab="map"><span>🗺️</span><small>Karte</small></button>
+    <button class="mobile-tab" data-tab="quests"><span>🏆</span><small>Quests</small></button>
+    <button class="mobile-tab" data-tab="community"><span>👥</span><small>Crew</small></button>
+    <button class="mobile-tab" data-tab="wallet"><span>🎟️</span><small>Wallet</small></button>
+  </nav>
+
+  <!-- Article Reader Modal -->
+  <div id="article-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-article-title">
+    <div class="modal-sheet article-sheet">
+      <div class="modal-brand-header">
+        <img src="assets/starzone_header_logo.png" alt="starzone presented by Sunrise" class="brand-logo modal-logo" />
+        <div class="modal-header-actions">
+          <button id="modal-bookmark-btn" class="icon-btn" title="Artikel merken" aria-label="Artikel merken">🔖</button>
+          <button id="modal-close-btn" class="icon-btn" title="Schließen" aria-label="Schließen">✕</button>
+        </div>
+      </div>
+      <div id="article-modal-body" class="article-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Generic Info / QR / Privacy Modal -->
+  <div id="info-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-sheet info-sheet">
+      <div class="modal-brand-header">
+        <img src="assets/starzone_header_logo.png" alt="starzone presented by Sunrise" class="brand-logo modal-logo" />
+        <button id="info-modal-close" class="icon-btn" aria-label="Schließen">✕</button>
+      </div>
+      <div id="info-modal-body" class="info-modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
