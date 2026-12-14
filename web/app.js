@@ -63,9 +63,9 @@ function defaultAppState() {
       { id: "p2", author: "Jonas B.", handle: "@jonas_beats", stage: "Seebühne West", time: "vor 14 Min.", text: "Sonnenuntergang über dem Wasser + Klara & The Waves = pure Gänsehaut ✨", likes: 19, liked: true },
     ],
     crew: [
-      { name: "Maja", status: "Vor Nordstern Hauptbühne", x: 31, y: 40 },
-      { name: "Jonas", status: "Seebühne West · Ufer", x: 64, y: 34 },
-      { name: "Lina", status: "starzone Lounge", x: 25, y: 50 },
+      { name: "Maja", status: "Vor Nordstern Hauptbühne", x: 38, y: 22 },
+      { name: "Jonas", status: "Seebühne West · Ufer", x: 78, y: 42 },
+      { name: "Lina", status: "starzone Lounge", x: 18, y: 66 },
     ],
     passes: [
       { id: "w1", type: "Festival-Pass", title: "starzone 3-Tage VIP Fastlane", code: "STZ-2026-VIP-8841", redeemed: false },
