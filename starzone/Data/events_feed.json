@@ -1,63 +1,19 @@
 {
   "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
   "starzoneEventsURL": "https://starzone.ch/de/page/events",
-  "fetchedAt": "2026-12-14T14:57:10Z",
-  "fabricCount": 1,
-  "totalCount": 20,
+  "fetchedAt": "2026-12-15T07:38:58Z",
+  "fabricCount": 0,
+  "totalCount": 19,
   "events": [
-    {
-      "id": "fabric-21725632",
-      "source": "msFabric",
-      "isHighlight": true,
-      "title": "Rolando Villazón & Xavier de Maistre - Serenata Latina",
-      "artist": "Rolando Villazón & Xavier de Maistre",
-      "venue": "Tonhalle - Grosser Saal",
-      "city": "Zürich",
-      "address": "Claridenstrasse 7, 8002 Zürich",
-      "dateLabel": "06.06.2027",
-      "timeLabel": "19:30",
-      "startIso": "2027-06-06T19:30:00+02:00",
-      "category": "Kultur",
-      "genre": "Classic",
-      "badges": [
-        "MS Fabric Feed",
-        "Priority Tickets",
-        "Fanticket"
-      ],
-      "imageURL": "https://www.ticketcorner.ch/obj/media/CH-eventim/teaser/fantickets/2026/rolando-villazon-tickets-2027-v3.jpg",
-      "ticketURL": "https://www.ticketcorner.ch/event/rolando-villazon-xavier-de-maistre-tonhalle-zuerich-21725632/?affiliate=HCR",
-      "minPrice": 10.7,
-      "maxPrice": 232.9,
-      "priceCategories": [
-        "Premium Sitzplatz (232,90 CHF)",
-        "1. Kategorie (192,90 CHF)",
-        "2. Kategorie (152,90 CHF)",
-        "3. Kategorie (122,90 CHF)",
-        "4. Kategorie (82,80 CHF)",
-        "5. Kategorie Hörplätze (10,70 CHF)",
-        "Bühnenplatz (82,80 CHF)"
-      ],
-      "rating": 4.5,
-      "ratingCount": 8,
-      "promoter": "Concerts Pamplona GmbH",
-      "paragraphs": [
-        "Die Weltstars Rolando Villazón und Xavier de Maistre nehmen das Publikum mit auf eine emotionale Reise. Der weltweit gefeierte und beliebte Startenor und der herausragende Harfenist präsentieren ihren umjubelten Liederabend »Serenata Latina«. Auf dem Programm stehen die schönsten Momente von Komponisten wie Ginastera, Guastavino und de Falla. Ein berührender Abend mit südamerikanischem Flair.",
-        "Rolando Villazón lebt in Paris. Er gilt als einer der vielseitigsten Künstler unserer Zeit und ist auch als Regisseur, Schriftsteller, TV- und Radio-Persönlichkeit, Intendant der Salzburger Mozartwoche und künstlerischer Leiter der Stiftung Mozarteum bekannt.",
-        "Xavier de Maistre gilt international als einer der besten Harfenisten. Im Alter von nur 25 Jahren wurde er als erster französischer Musiker bei den Wiener Philharmonikern aufgenommen. Als Solist spielt er regelmäßig mit den renommiertesten Orchestern.",
-        "Besetzung\nRolando Villazón (Tenor)\nXavier de Maistre (Harfe)",
-        "Programm\nWerke u.a. von Ginastera,\nGuastavino und de Falla",
-        "Konzertdauer\nca. 1 Stunde 45 Minuten\ninkl. Pause (ca. 25 Minuten)"
-      ]
-    },
     {
       "id": "starzone-sunice-festival-st-moritz-2027-sunrise",
       "source": "starzone.ch",
       "isHighlight": true,
       "title": "SunIce Festival St. Moritz 2027",
       "artist": "SunIce Festival St. Moritz 2027",
-      "venue": "Salastrains",
+      "venue": "Zielgebiet Salastrains",
       "city": "St. Moritz",
-      "address": "Salastrains, ST. MORITZ",
+      "address": "Zielgebiet Salastrains, ST. MORITZ",
       "dateLabel": "01.04.2027 - 03.04.2027",
       "timeLabel": "",
       "startIso": "2027-04-01T18:00:00+02:00",
@@ -75,7 +31,7 @@
       "ratingCount": 0,
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
-        "SunIce Festival St. Moritz 2027 findet am 01.04.2027 - 03.04.2027 in Salastrains, ST. MORITZ statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+        "SunIce Festival St. Moritz 2027 findet am 01.04.2027 - 03.04.2027 in Zielgebiet Salastrains, ST. MORITZ statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     },
     {
@@ -311,122 +267,6 @@
       ]
     },
     {
-      "id": "starzone-the-music-of-queen-live-2026",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "The Music of QUEEN - Live 2026/2027",
-      "artist": "The Music of QUEEN - Live 2026/2027",
-      "venue": "Mehrere Veranstaltungsorte",
-      "city": "Schweiz",
-      "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "14.12.2026 - 21.11.2027",
-      "timeLabel": "",
-      "startIso": "2026-12-14T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/YmE3MzVhNmI5MzViODdiYzFhNzMxNjhmNGZhZWJiMGZfYWEwZDViOTc2MDRhMjE4ZGU3Zjg3NGZjMzQ3MWM2NDUuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/the-music-of-queen-live-2026",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "The Music of QUEEN - Live 2026/2027 findet am 14.12.2026 - 21.11.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-piledriver",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Piledriver",
-      "artist": "Piledriver",
-      "venue": "Kulturfabrik Kofmehl",
-      "city": "Solothurn",
-      "address": "Kulturfabrik Kofmehl, SOLOTHURN",
-      "dateLabel": "14.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-14T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/OWQ5MTI0NTg5ODQxYTgyNWUwNjNmNDBjNTZiODYzOGFfYmNmMzdhOWNiMzM2ZTEyYzNiY2VmNTkwZjgzNzEyMWUuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/piledriver",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Piledriver findet am 14.12.2026 in Kulturfabrik Kofmehl, SOLOTHURN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-rockballaden-bei-kerzenschein",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Rockballaden bei Kerzenschein",
-      "artist": "Rockballaden bei Kerzenschein",
-      "venue": "Forum St. Katharinen",
-      "city": "St. Gallen",
-      "address": "Forum St. Katharinen, ST. GALLEN",
-      "dateLabel": "14.12.2026 - 22.03.2027",
-      "timeLabel": "",
-      "startIso": "2026-12-14T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/ZjViNmJmNzk0NmYzMWMxMzFjYWZiMWJkNTQ1NjI0OGVfMjhjZWE4NjcyMWY2MDQxOTlhNjNmYzNjMzEyMzZiMjEuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/rockballaden-bei-kerzenschein",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Rockballaden bei Kerzenschein findet am 14.12.2026 - 22.03.2027 in Forum St. Katharinen, ST. GALLEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-nits",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Nits",
-      "artist": "Nits",
-      "venue": "Kaufleuten",
-      "city": "Zürich",
-      "address": "Kaufleuten, ZÜRICH",
-      "dateLabel": "14.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-14T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/N2ZiZjIzMGI3YjM5YTgxZjRlOWRlY2U5NmIwZTNiYzVfOGIxMDU1NWZjMTg4YzYzMzRlNDcwZmY5ODYzODkzNjcuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/nits",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Nits findet am 14.12.2026 in Kaufleuten, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
       "id": "starzone-indochine",
       "source": "starzone.ch",
       "isHighlight": false,
@@ -482,6 +322,35 @@
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
         "Veronica Fusaro findet am 15.12.2026 - 16.12.2026 in Kaufleuten - Klubsaal, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-rockballaden-bei-kerzenschein",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Rockballaden bei Kerzenschein",
+      "artist": "Rockballaden bei Kerzenschein",
+      "venue": "Forum St. Katharinen",
+      "city": "St. Gallen",
+      "address": "Forum St. Katharinen, ST. GALLEN",
+      "dateLabel": "15.12.2026 - 22.03.2027",
+      "timeLabel": "",
+      "startIso": "2026-12-15T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ZjViNmJmNzk0NmYzMWMxMzFjYWZiMWJkNTQ1NjI0OGVfMjhjZWE4NjcyMWY2MDQxOTlhNjNmYzNjMzEyMzZiMjEuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/rockballaden-bei-kerzenschein",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Rockballaden bei Kerzenschein findet am 15.12.2026 - 22.03.2027 in Forum St. Katharinen, ST. GALLEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     },
     {
@@ -598,6 +467,93 @@
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
         "Lynda Lemay & Jean-Félix Lalanne findet am 16.12.2026 in Salle de l'Alhambra, GENÈVE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-hecht-weihnachten-2026-1",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "HECHT - Weihnachten 2026",
+      "artist": "HECHT - Weihnachten 2026",
+      "venue": "X-TRA",
+      "city": "Zürich",
+      "address": "X-TRA, ZÜRICH",
+      "dateLabel": "16.12.2026 - 20.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-16T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/OTkzMGViMGM5MTlhMzVlZWRjNmE2NmY5ZTk1NzMyZDRfM2ZjOTcwMzRiMzAxYjIyNTZiN2I1NzRlZjY1MDk1ZDcuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/hecht-weihnachten-2026-1",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "HECHT - Weihnachten 2026 findet am 16.12.2026 - 20.12.2026 in X-TRA, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-seraina-tellis-x-mas-acoustic-nights",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Seraina Telli's X-Mas Acoustic Nights",
+      "artist": "Seraina Telli's X-Mas Acoustic Nights",
+      "venue": "Kulturkarussell Rössli",
+      "city": "Stäfa",
+      "address": "Kulturkarussell Rössli, STÄFA",
+      "dateLabel": "17.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-17T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/MGZlZTAwZTcyMTJhZGQ3NDMyNGRkZmJkNDEzZTdjNWJfNDQ5ZWU1ZjdkNWU0MDRhYWQxZjY1NTQ4MmMwN2YxMjYuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/seraina-tellis-x-mas-acoustic-nights",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Seraina Telli's X-Mas Acoustic Nights findet am 17.12.2026 in Kulturkarussell Rössli, STÄFA statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-mr-rain",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Mr. Rain",
+      "artist": "Mr. Rain",
+      "venue": "LAC - Sala Teatro",
+      "city": "Lugano",
+      "address": "LAC - Sala Teatro, LUGANO",
+      "dateLabel": "17.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-17T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/NzA1YWFkNDdmYWVmMTMyOTVmZjU4MTBiNWQyMTNiNTFfNDI1ODA3MTU1N2ZkMGU1YjdjNWJiZjFhOTk1ZDU1ZjEuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/mr-rain",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Mr. Rain findet am 17.12.2026 in LAC - Sala Teatro, LUGANO statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     }
   ]
