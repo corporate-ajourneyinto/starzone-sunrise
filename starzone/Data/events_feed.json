@@ -1,7 +1,7 @@
 {
   "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
   "starzoneEventsURL": "https://starzone.ch/de/page/events",
-  "fetchedAt": "2026-12-16T06:42:28Z",
+  "fetchedAt": "2026-12-17T06:42:52Z",
   "fabricCount": 0,
   "totalCount": 19,
   "events": [
@@ -267,151 +267,6 @@
       ]
     },
     {
-      "id": "starzone-steve-n-seagulls",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Steve' N' Seagulls",
-      "artist": "Steve' N' Seagulls",
-      "venue": "Kulturfabrik Kofmehl",
-      "city": "Solothurn",
-      "address": "Kulturfabrik Kofmehl, SOLOTHURN",
-      "dateLabel": "16.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-16T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/YzQ0MzE2ZjRkNmU2YWViMmMzODg0N2MwYjlhMTkxMTZfMWY3MWFmYjA4ZTk1NTkzNmU4ZTNmN2FhMWE5ZWYyOWMuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/steve-n-seagulls",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Steve' N' Seagulls findet am 16.12.2026 in Kulturfabrik Kofmehl, SOLOTHURN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-indochine",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Indochine",
-      "artist": "Indochine",
-      "venue": "Arena Genève",
-      "city": "Genève",
-      "address": "Arena Genève, GENÈVE",
-      "dateLabel": "16.12.2026 - 17.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-16T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/Yzg4YzQ1ZjM0OTg5NmIzMTdlMjYzY2JjNDM3ZDY5N2JfOTg5YjUwMTcxZmFhMGJmNjA0YzljMGQ5NDQwNmY4YWMuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/indochine",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Indochine findet am 16.12.2026 - 17.12.2026 in Arena Genève, GENÈVE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-eliane-magic-christmas-2026",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Eliane - Magic Christmas 2026",
-      "artist": "Eliane - Magic Christmas 2026",
-      "venue": "Mehrere Veranstaltungsorte",
-      "city": "Schweiz",
-      "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "16.12.2026 - 23.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-16T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/Mjk3NDc0ZGRkMTE4ODdjMGY1ZDgxMDIyY2NhODM2YTFfY2Q3YzJkNzk1ZGYwYzljNGI5NDA5ZTFmMzM2ZGZlNTYuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/eliane-magic-christmas-2026",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Eliane - Magic Christmas 2026 findet am 16.12.2026 - 23.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-lynda-lemay-and-jean-felix-lalanne",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Lynda Lemay & Jean-Félix Lalanne",
-      "artist": "Lynda Lemay & Jean-Félix Lalanne",
-      "venue": "Salle de l'Alhambra",
-      "city": "Genève",
-      "address": "Salle de l'Alhambra, GENÈVE",
-      "dateLabel": "16.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-16T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/N2FhMTRlZjE5N2QwZjhjNTIxMmVjMWQ0NDNlMTJlZGRfYzYwNzA0Yzg5MjFhNDg0ZDg0ODI0N2U5YTdhNTJkM2IuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/lynda-lemay-and-jean-felix-lalanne",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Lynda Lemay & Jean-Félix Lalanne findet am 16.12.2026 in Salle de l'Alhambra, GENÈVE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-hecht-weihnachten-2026-1",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "HECHT - Weihnachten 2026",
-      "artist": "HECHT - Weihnachten 2026",
-      "venue": "X-TRA",
-      "city": "Zürich",
-      "address": "X-TRA, ZÜRICH",
-      "dateLabel": "16.12.2026 - 20.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-16T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/OTkzMGViMGM5MTlhMzVlZWRjNmE2NmY5ZTk1NzMyZDRfM2ZjOTcwMzRiMzAxYjIyNTZiN2I1NzRlZjY1MDk1ZDcuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/hecht-weihnachten-2026-1",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "HECHT - Weihnachten 2026 findet am 16.12.2026 - 20.12.2026 in X-TRA, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
       "id": "starzone-seraina-tellis-x-mas-acoustic-nights",
       "source": "starzone.ch",
       "isHighlight": false,
@@ -470,6 +325,35 @@
       ]
     },
     {
+      "id": "starzone-indochine",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Indochine",
+      "artist": "Indochine",
+      "venue": "Arena Genève",
+      "city": "Genève",
+      "address": "Arena Genève, GENÈVE",
+      "dateLabel": "17.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-17T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/Yzg4YzQ1ZjM0OTg5NmIzMTdlMjYzY2JjNDM3ZDY5N2JfOTg5YjUwMTcxZmFhMGJmNjA0YzljMGQ5NDQwNmY4YWMuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/indochine",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Indochine findet am 17.12.2026 in Arena Genève, GENÈVE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
       "id": "starzone-marie-louise-werth-and-band-merry-christmas-tour-2026",
       "source": "starzone.ch",
       "isHighlight": false,
@@ -496,6 +380,35 @@
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
         "Marie Louise Werth & Band – Merry Christmas Tour 2026 findet am 17.12.2026 - 22.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-hecht-weihnachten-2026-1",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "HECHT - Weihnachten 2026",
+      "artist": "HECHT - Weihnachten 2026",
+      "venue": "X-TRA",
+      "city": "Zürich",
+      "address": "X-TRA, ZÜRICH",
+      "dateLabel": "17.12.2026 - 20.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-17T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/OTkzMGViMGM5MTlhMzVlZWRjNmE2NmY5ZTk1NzMyZDRfM2ZjOTcwMzRiMzAxYjIyNTZiN2I1NzRlZjY1MDk1ZDcuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/hecht-weihnachten-2026-1",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "HECHT - Weihnachten 2026 findet am 17.12.2026 - 20.12.2026 in X-TRA, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     },
     {
@@ -554,6 +467,93 @@
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
         "Rikas findet am 18.12.2026 in Plaza, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-live-wire-1",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "live/wire",
+      "artist": "live/wire",
+      "venue": "Mehrere Veranstaltungsorte",
+      "city": "Schweiz",
+      "address": "Mehrere Veranstaltungsorte",
+      "dateLabel": "18.12.2026 - 13.02.2027",
+      "timeLabel": "",
+      "startIso": "2026-12-18T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ZTdkYmVjZTM2MDQxNWUwOTUxMmMwZmFhNmUwNzM0MzlfYmY2NzlkZmVjNjU3MWExZmI1ZTBhYmI4NWJiNmI0ZTUuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/live-wire-1",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "live/wire findet am 18.12.2026 - 13.02.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-abba-hits",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "ABBA Hits",
+      "artist": "ABBA Hits",
+      "venue": "Salle Paderewski",
+      "city": "Lausanne",
+      "address": "Salle Paderewski, LAUSANNE",
+      "dateLabel": "18.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-18T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/M2M2ZGU4Yjk4NzhjYTZmMmI3NWM3ZjNjNWJjYzhmY2FfOThjZmMyMTVhNzBjZjMyMGJlNmMxMGU4M2JlNGJhMDEuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/abba-hits",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "ABBA Hits findet am 18.12.2026 in Salle Paderewski, LAUSANNE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-los-fastidios-zoo-escape",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Los Fastidios | Zoo Escape",
+      "artist": "Los Fastidios | Zoo Escape",
+      "venue": "Sedel",
+      "city": "Emmenbrücke",
+      "address": "Sedel, EMMENBRÜCKE",
+      "dateLabel": "18.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-18T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/Nzg4YTI3YTI1NWNkNTExZDE4NmU2OWM3YTZlYWI1NmRfYzNiMTAzOWQyMmRlZWMwZGM5Y2U0NDk3ZGMwNzkzNzMuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/los-fastidios-zoo-escape",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Los Fastidios | Zoo Escape findet am 18.12.2026 in Sedel, EMMENBRÜCKE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     }
   ]
