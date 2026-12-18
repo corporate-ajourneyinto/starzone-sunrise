@@ -1,7 +1,7 @@
 {
   "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
   "starzoneEventsURL": "https://starzone.ch/de/page/events",
-  "fetchedAt": "2026-12-17T06:42:52Z",
+  "fetchedAt": "2026-12-18T06:41:34Z",
   "fabricCount": 0,
   "totalCount": 19,
   "events": [
@@ -267,180 +267,6 @@
       ]
     },
     {
-      "id": "starzone-seraina-tellis-x-mas-acoustic-nights",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Seraina Telli's X-Mas Acoustic Nights",
-      "artist": "Seraina Telli's X-Mas Acoustic Nights",
-      "venue": "Kulturkarussell Rössli",
-      "city": "Stäfa",
-      "address": "Kulturkarussell Rössli, STÄFA",
-      "dateLabel": "17.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-17T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/MGZlZTAwZTcyMTJhZGQ3NDMyNGRkZmJkNDEzZTdjNWJfNDQ5ZWU1ZjdkNWU0MDRhYWQxZjY1NTQ4MmMwN2YxMjYuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/seraina-tellis-x-mas-acoustic-nights",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Seraina Telli's X-Mas Acoustic Nights findet am 17.12.2026 in Kulturkarussell Rössli, STÄFA statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-mr-rain",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Mr. Rain",
-      "artist": "Mr. Rain",
-      "venue": "LAC - Sala Teatro",
-      "city": "Lugano",
-      "address": "LAC - Sala Teatro, LUGANO",
-      "dateLabel": "17.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-17T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/NzA1YWFkNDdmYWVmMTMyOTVmZjU4MTBiNWQyMTNiNTFfNDI1ODA3MTU1N2ZkMGU1YjdjNWJiZjFhOTk1ZDU1ZjEuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/mr-rain",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Mr. Rain findet am 17.12.2026 in LAC - Sala Teatro, LUGANO statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-indochine",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Indochine",
-      "artist": "Indochine",
-      "venue": "Arena Genève",
-      "city": "Genève",
-      "address": "Arena Genève, GENÈVE",
-      "dateLabel": "17.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-17T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/Yzg4YzQ1ZjM0OTg5NmIzMTdlMjYzY2JjNDM3ZDY5N2JfOTg5YjUwMTcxZmFhMGJmNjA0YzljMGQ5NDQwNmY4YWMuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/indochine",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Indochine findet am 17.12.2026 in Arena Genève, GENÈVE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-marie-louise-werth-and-band-merry-christmas-tour-2026",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Marie Louise Werth & Band – Merry Christmas Tour 2026",
-      "artist": "Marie Louise Werth & Band – Merry Christmas Tour 2026",
-      "venue": "Mehrere Veranstaltungsorte",
-      "city": "Schweiz",
-      "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "17.12.2026 - 22.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-17T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/ZjlhNzEwNzhhYmQzOGZiYTViNjNiYTEyMmRiMDk5ZmNfNmE4YzRlYWFiMjZiYjc0OWZjYjVhMGEwMjQ3OTQwM2QuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/marie-louise-werth-and-band-merry-christmas-tour-2026",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Marie Louise Werth & Band – Merry Christmas Tour 2026 findet am 17.12.2026 - 22.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-hecht-weihnachten-2026-1",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "HECHT - Weihnachten 2026",
-      "artist": "HECHT - Weihnachten 2026",
-      "venue": "X-TRA",
-      "city": "Zürich",
-      "address": "X-TRA, ZÜRICH",
-      "dateLabel": "17.12.2026 - 20.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-17T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/OTkzMGViMGM5MTlhMzVlZWRjNmE2NmY5ZTk1NzMyZDRfM2ZjOTcwMzRiMzAxYjIyNTZiN2I1NzRlZjY1MDk1ZDcuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/hecht-weihnachten-2026-1",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "HECHT - Weihnachten 2026 findet am 17.12.2026 - 20.12.2026 in X-TRA, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-i-quattro-swissmas-die-grosse-schweizer-weihnachtstournee-2026",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026",
-      "artist": "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026",
-      "venue": "Mehrere Veranstaltungsorte",
-      "city": "Schweiz",
-      "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "17.12.2026 - 22.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-17T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/MzBkZjFkZTNiMzg0ZjY0NDkyOWVhNGQyODI5MmY1MjlfMjU3MDNlZjAwNTY0ZGNkNDI5NWFiMzI2OGE4MzY0MjYuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/i-quattro-swissmas-die-grosse-schweizer-weihnachtstournee-2026",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026 findet am 17.12.2026 - 22.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
       "id": "starzone-rikas-1",
       "source": "starzone.ch",
       "isHighlight": false,
@@ -554,6 +380,180 @@
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
         "Los Fastidios | Zoo Escape findet am 18.12.2026 in Sedel, EMMENBRÜCKE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-heimweh",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Heimweh",
+      "artist": "Heimweh",
+      "venue": "Rapidplatz",
+      "city": "Dietikon",
+      "address": "Rapidplatz, DIETIKON",
+      "dateLabel": "18.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-18T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/MjI2OTgxNjVmZWI0ZjkyMjJhYzM2ODEzMmQwYzVlZTFfZDg2NWJlNGNhMWRiM2MyZjkxNzViNTY4YzA0ZDJlMDguanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/heimweh",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Heimweh findet am 18.12.2026 in Rapidplatz, DIETIKON statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-snowrow-festival-arosa-2026",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "SnowRow Festival Arosa 2026",
+      "artist": "SnowRow Festival Arosa 2026",
+      "venue": "Sport- und Kongresszentrum",
+      "city": "Arosa",
+      "address": "Sport- und Kongresszentrum, AROSA",
+      "dateLabel": "18.12.2026 - 20.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-18T18:00:00+02:00",
+      "category": "Festival",
+      "genre": "Festival",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ZmY3MzY2NjBlZTc2ZDUzMGUzODQzYmE5YzExZGVlZDVfYTdkZjhhZTkyMDNmZDk5NjQ5MGRiYzMyNDUyZWE3MmQuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/snowrow-festival-arosa-2026",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "SnowRow Festival Arosa 2026 findet am 18.12.2026 - 20.12.2026 in Sport- und Kongresszentrum, AROSA statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-eliane-magic-christmas-2026",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Eliane - Magic Christmas 2026",
+      "artist": "Eliane - Magic Christmas 2026",
+      "venue": "Mehrere Veranstaltungsorte",
+      "city": "Schweiz",
+      "address": "Mehrere Veranstaltungsorte",
+      "dateLabel": "18.12.2026 - 23.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-18T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/Mjk3NDc0ZGRkMTE4ODdjMGY1ZDgxMDIyY2NhODM2YTFfY2Q3YzJkNzk1ZGYwYzljNGI5NDA5ZTFmMzM2ZGZlNTYuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/eliane-magic-christmas-2026",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Eliane - Magic Christmas 2026 findet am 18.12.2026 - 23.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-florian-ast",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Florian Ast",
+      "artist": "Florian Ast",
+      "venue": "Revier Hotel Säntispark",
+      "city": "Abtwil",
+      "address": "Revier Hotel Säntispark, ABTWIL",
+      "dateLabel": "18.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-18T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ZjYwMmQ2Zjk1N2FlZDc0YjBjMzE0ODcyYTVhNTY3MGRfYmU5N2M1NmJiZWUyNTFkMWYzOGNjOTU4YjU3MmUyZmMuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/florian-ast",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Florian Ast findet am 18.12.2026 in Revier Hotel Säntispark, ABTWIL statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-marie-louise-werth-and-band-merry-christmas-tour-2026",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Marie Louise Werth & Band – Merry Christmas Tour 2026",
+      "artist": "Marie Louise Werth & Band – Merry Christmas Tour 2026",
+      "venue": "Mehrere Veranstaltungsorte",
+      "city": "Schweiz",
+      "address": "Mehrere Veranstaltungsorte",
+      "dateLabel": "18.12.2026 - 22.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-18T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ZjlhNzEwNzhhYmQzOGZiYTViNjNiYTEyMmRiMDk5ZmNfNmE4YzRlYWFiMjZiYjc0OWZjYjVhMGEwMjQ3OTQwM2QuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/marie-louise-werth-and-band-merry-christmas-tour-2026",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Marie Louise Werth & Band – Merry Christmas Tour 2026 findet am 18.12.2026 - 22.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-hc-fribourg-gotteron-national-league-2026-27",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "HC Fribourg-Gottéron - National League 2026/27",
+      "artist": "HC Fribourg-Gottéron - National League 2026/27",
+      "venue": "BCF Arena",
+      "city": "Fribourg",
+      "address": "BCF Arena, FRIBOURG",
+      "dateLabel": "18.12.2026 - 01.03.2027",
+      "timeLabel": "",
+      "startIso": "2026-12-18T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/MDdlYzc1NjZlNjc1YTg3MmQxNDNlMDAwNGU3ODJkNmVfMTRhNzBjOWUwNjRmOGEzMjJhYzU5ZTJjMWFjMjliNjkuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/hc-fribourg-gotteron-national-league-2026-27",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "HC Fribourg-Gottéron - National League 2026/27 findet am 18.12.2026 - 01.03.2027 in BCF Arena, FRIBOURG statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     }
   ]
