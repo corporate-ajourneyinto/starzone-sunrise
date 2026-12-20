@@ -1,7 +1,7 @@
 {
   "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
   "starzoneEventsURL": "https://starzone.ch/de/page/events",
-  "fetchedAt": "2026-12-19T06:34:22Z",
+  "fetchedAt": "2026-12-20T06:37:28Z",
   "fabricCount": 0,
   "totalCount": 19,
   "events": [
@@ -267,35 +267,6 @@
       ]
     },
     {
-      "id": "starzone-live-wire-1",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "live/wire",
-      "artist": "live/wire",
-      "venue": "Mehrere Veranstaltungsorte",
-      "city": "Schweiz",
-      "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "18.12.2026 - 13.02.2027",
-      "timeLabel": "",
-      "startIso": "2026-12-18T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/ZTdkYmVjZTM2MDQxNWUwOTUxMmMwZmFhNmUwNzM0MzlfYmY2NzlkZmVjNjU3MWExZmI1ZTBhYmI4NWJiNmI0ZTUuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/live-wire-1",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "live/wire findet am 18.12.2026 - 13.02.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
       "id": "starzone-snowrow-festival-arosa-2026",
       "source": "starzone.ch",
       "isHighlight": false,
@@ -325,15 +296,15 @@
       ]
     },
     {
-      "id": "starzone-suicide-catdoors",
+      "id": "starzone-live-wire-1",
       "source": "starzone.ch",
       "isHighlight": false,
-      "title": "Suicide Catdoors",
-      "artist": "Suicide Catdoors",
-      "venue": "Sedel",
-      "city": "Emmenbrücke",
-      "address": "Sedel, EMMENBRÜCKE",
-      "dateLabel": "19.12.2026",
+      "title": "live/wire",
+      "artist": "live/wire",
+      "venue": "Rox music bar",
+      "city": "Spiez",
+      "address": "Rox music bar, SPIEZ",
+      "dateLabel": "19.12.2026 - 13.02.2027",
       "timeLabel": "",
       "startIso": "2026-12-19T18:00:00+02:00",
       "category": "Konzert & Event",
@@ -341,8 +312,8 @@
       "badges": [
         "starzone Event"
       ],
-      "imageURL": "https://starzone.ch/thumb/NzczNjA3N2MwMzBlYjZiZWI4M2M2YTZiNDFkNWI1NDdfYWFjN2ViMWExYzY2ZGZkYTI1NWYzNmIxNzJlYTFhYTQuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/suicide-catdoors",
+      "imageURL": "https://starzone.ch/thumb/ZTdkYmVjZTM2MDQxNWUwOTUxMmMwZmFhNmUwNzM0MzlfYmY2NzlkZmVjNjU3MWExZmI1ZTBhYmI4NWJiNmI0ZTUuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/live-wire-1",
       "minPrice": null,
       "maxPrice": null,
       "priceCategories": [],
@@ -350,57 +321,28 @@
       "ratingCount": 0,
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
-        "Suicide Catdoors findet am 19.12.2026 in Sedel, EMMENBRÜCKE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+        "live/wire findet am 19.12.2026 - 13.02.2027 in Rox music bar, SPIEZ statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     },
     {
-      "id": "starzone-stubete-gang-am-limmatzauber-1",
+      "id": "starzone-stefanie-heinzmann",
       "source": "starzone.ch",
       "isHighlight": false,
-      "title": "Stubete Gäng am Limmatzauber",
-      "artist": "Stubete Gäng am Limmatzauber",
-      "venue": "Rapidplatz",
-      "city": "Dietikon",
-      "address": "Rapidplatz, DIETIKON",
-      "dateLabel": "19.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-19T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/NzU5MWQwODkxOTY2MWU1ZjVjZTQ1OTAwYTQxNmNjMWVfZTQ2YjYzZWMwMWZmMmIxMTMwNmY1OWJjYjhhZDRmZjEuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/stubete-gang-am-limmatzauber-1",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Stubete Gäng am Limmatzauber findet am 19.12.2026 in Rapidplatz, DIETIKON statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-songbird-festival-davos-2026",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Songbird Festival Davos 2026",
-      "artist": "Songbird Festival Davos 2026",
+      "title": "Stefanie Heinzmann",
+      "artist": "Stefanie Heinzmann",
       "venue": "Mehrere Veranstaltungsorte",
       "city": "Schweiz",
       "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "19.12.2026",
+      "dateLabel": "20.12.2026 - 21.12.2026",
       "timeLabel": "",
-      "startIso": "2026-12-19T18:00:00+02:00",
-      "category": "Festival",
-      "genre": "Festival",
+      "startIso": "2026-12-20T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
       "badges": [
         "starzone Event"
       ],
-      "imageURL": "https://starzone.ch/thumb/MTJjYTQ4YTk3NmJhMGRlYzE0ODgyZDUyYjRkNmExZjBfNmEyNDRjZjE0NzUzNWJiZDk5ZmUwZWNkMGY5Y2M2NTYuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/songbird-festival-davos-2026",
+      "imageURL": "https://starzone.ch/thumb/YTcyYzEyMDdmNzE5YmEwZjYxODA0MGU1YmM0NzQ5NGJfNjc1M2RjY2Y3ZGU0MWFlMWVkZmY0OWExY2JlMjNiYTUuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/stefanie-heinzmann",
       "minPrice": null,
       "maxPrice": null,
       "priceCategories": [],
@@ -408,7 +350,36 @@
       "ratingCount": 0,
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
-        "Songbird Festival Davos 2026 findet am 19.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+        "Stefanie Heinzmann findet am 20.12.2026 - 21.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-michael-von-der-heide-and-gaste",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Michael von der Heide & Gäste",
+      "artist": "Michael von der Heide & Gäste",
+      "venue": "Casinotheater Winterthur",
+      "city": "Winterthur",
+      "address": "Casinotheater Winterthur, WINTERTHUR",
+      "dateLabel": "20.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-20T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/NzQ5N2ViODIxNGUzM2FiMGVmM2I3NWM0MzIyYzBiNzZfMmUyYTg2ZWRhNDYzOGUxZWQxZTljNGM0MWEyMDExNWQuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/michael-von-der-heide-and-gaste",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Michael von der Heide & Gäste findet am 20.12.2026 in Casinotheater Winterthur, WINTERTHUR statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     },
     {
@@ -420,9 +391,9 @@
       "venue": "Forum St. Katharinen",
       "city": "St. Gallen",
       "address": "Forum St. Katharinen, ST. GALLEN",
-      "dateLabel": "19.12.2026 - 22.03.2027",
+      "dateLabel": "20.12.2026 - 22.03.2027",
       "timeLabel": "",
-      "startIso": "2026-12-19T18:00:00+02:00",
+      "startIso": "2026-12-20T18:00:00+02:00",
       "category": "Konzert & Event",
       "genre": "Live-Event",
       "badges": [
@@ -437,57 +408,57 @@
       "ratingCount": 0,
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
-        "Rockballaden bei Kerzenschein findet am 19.12.2026 - 22.03.2027 in Forum St. Katharinen, ST. GALLEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+        "Rockballaden bei Kerzenschein findet am 20.12.2026 - 22.03.2027 in Forum St. Katharinen, ST. GALLEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     },
     {
-      "id": "starzone-verknipt-sunrise-starzone-lounge",
+      "id": "starzone-marie-louise-werth-and-band-merry-christmas-tour-2026",
       "source": "starzone.ch",
       "isHighlight": false,
-      "title": "Verknipt - Sunrise starzone Lounge",
-      "artist": "Verknipt - Sunrise starzone Lounge",
-      "venue": "Hallenstadion",
+      "title": "Marie Louise Werth & Band – Merry Christmas Tour 2026",
+      "artist": "Marie Louise Werth & Band – Merry Christmas Tour 2026",
+      "venue": "Mehrere Veranstaltungsorte",
+      "city": "Schweiz",
+      "address": "Mehrere Veranstaltungsorte",
+      "dateLabel": "20.12.2026 - 22.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-20T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ZjlhNzEwNzhhYmQzOGZiYTViNjNiYTEyMmRiMDk5ZmNfNmE4YzRlYWFiMjZiYjc0OWZjYjVhMGEwMjQ3OTQwM2QuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/marie-louise-werth-and-band-merry-christmas-tour-2026",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Marie Louise Werth & Band – Merry Christmas Tour 2026 findet am 20.12.2026 - 22.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-hecht-weihnachten-2026-1",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "HECHT - Weihnachten 2026",
+      "artist": "HECHT - Weihnachten 2026",
+      "venue": "X-TRA",
       "city": "Zürich",
-      "address": "Hallenstadion, ZÜRICH",
-      "dateLabel": "19.12.2026",
+      "address": "X-TRA, ZÜRICH",
+      "dateLabel": "20.12.2026",
       "timeLabel": "",
-      "startIso": "2026-12-19T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "Hospitality Tickets"
-      ],
-      "imageURL": "https://starzone.ch/thumb/MTQ2YjFhOWVjNzNlZTIyMzUwYjgyMTE2MGEyYjIxM2NfMjc5NGQzZWZkYTlhZWNhOWNjMzU4ZmNjNTZkMWMwZDUuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/verknipt-sunrise-starzone-lounge",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Verknipt - Sunrise starzone Lounge findet am 19.12.2026 in Hallenstadion, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-bresh",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Bresh",
-      "artist": "Bresh",
-      "venue": "Stadthalle",
-      "city": "Dietikon",
-      "address": "Stadthalle, DIETIKON",
-      "dateLabel": "19.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-19T18:00:00+02:00",
+      "startIso": "2026-12-20T18:00:00+02:00",
       "category": "Konzert & Event",
       "genre": "Live-Event",
       "badges": [
         "starzone Event"
       ],
-      "imageURL": "https://starzone.ch/thumb/OTE1Y2RmZjg5OTNkYTI0NWRhMTM2ZjQwNzY0YTkyYjNfMzMzYTIxN2MzYmVkYWE3YmVhMzIxYTZlNzhjOGQzYmEuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/bresh",
+      "imageURL": "https://starzone.ch/thumb/OTkzMGViMGM5MTlhMzVlZWRjNmE2NmY5ZTk1NzMyZDRfM2ZjOTcwMzRiMzAxYjIyNTZiN2I1NzRlZjY1MDk1ZDcuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/hecht-weihnachten-2026-1",
       "minPrice": null,
       "maxPrice": null,
       "priceCategories": [],
@@ -495,36 +466,7 @@
       "ratingCount": 0,
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
-        "Bresh findet am 19.12.2026 in Stadthalle, DIETIKON statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-peter-reber",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Peter Reber",
-      "artist": "Peter Reber",
-      "venue": "OldCapitol",
-      "city": "Langenthal",
-      "address": "OldCapitol, LANGENTHAL",
-      "dateLabel": "19.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-19T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/OTYzOTM3MTMyZTk1ZDkwNjNiZWVjMDZhYmE4YmU3NDNfOGViZjRiYjliMTQ0MGNjY2Y2YWJiZjU1ZGRlNDU0Y2IuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/peter-reber",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Peter Reber findet am 19.12.2026 in OldCapitol, LANGENTHAL statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+        "HECHT - Weihnachten 2026 findet am 20.12.2026 in X-TRA, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     },
     {
@@ -536,9 +478,9 @@
       "venue": "Mehrere Veranstaltungsorte",
       "city": "Schweiz",
       "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "19.12.2026 - 22.12.2026",
+      "dateLabel": "20.12.2026 - 22.12.2026",
       "timeLabel": "",
-      "startIso": "2026-12-19T18:00:00+02:00",
+      "startIso": "2026-12-20T18:00:00+02:00",
       "category": "Konzert & Event",
       "genre": "Live-Event",
       "badges": [
@@ -553,7 +495,65 @@
       "ratingCount": 0,
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
-        "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026 findet am 19.12.2026 - 22.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+        "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026 findet am 20.12.2026 - 22.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-herr-pfenninger",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Herr Pfenninger",
+      "artist": "Herr Pfenninger",
+      "venue": "Kaufleuten - Festsaal",
+      "city": "Zürich",
+      "address": "Kaufleuten - Festsaal, ZÜRICH",
+      "dateLabel": "21.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-21T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ODcxNDUzODBlNzU0ZTU2ODM4MzJiOWE3NDE1MjUwOWFfNmQ5ZGYzMzRlZjM1YzE0ZThiYjZkZmU5ODI3ZTYwNzYuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/herr-pfenninger",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Herr Pfenninger findet am 21.12.2026 in Kaufleuten - Festsaal, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-fabienne-erni-acoustic-evening-christmas-special",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Fabienne Erni - Acoustic Evening Christmas Special",
+      "artist": "Fabienne Erni - Acoustic Evening Christmas Special",
+      "venue": "Plaza",
+      "city": "Zürich",
+      "address": "Plaza, ZÜRICH",
+      "dateLabel": "21.12.2026",
+      "timeLabel": "",
+      "startIso": "2026-12-21T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/MDQxOWNlNmEwYWM4ZDFiNjdkYzU3NjA1YjA3NDZiOTJfYjkyZmMwNDNhNDAzMGI2M2I1YTFlMzM0NmJiMDhiOTIuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/fabienne-erni-acoustic-evening-christmas-special",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Fabienne Erni - Acoustic Evening Christmas Special findet am 21.12.2026 in Plaza, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     }
   ]
