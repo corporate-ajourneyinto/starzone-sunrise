@@ -1,7 +1,7 @@
 {
   "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
   "starzoneEventsURL": "https://starzone.ch/de/page/events",
-  "fetchedAt": "2026-12-21T07:03:33Z",
+  "fetchedAt": "2026-12-22T06:48:43Z",
   "fabricCount": 0,
   "totalCount": 19,
   "events": [
@@ -267,151 +267,6 @@
       ]
     },
     {
-      "id": "starzone-stefanie-heinzmann",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Stefanie Heinzmann",
-      "artist": "Stefanie Heinzmann",
-      "venue": "Volkshaus",
-      "city": "Zürich",
-      "address": "Volkshaus, ZÜRICH",
-      "dateLabel": "21.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-21T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/YTcyYzEyMDdmNzE5YmEwZjYxODA0MGU1YmM0NzQ5NGJfNjc1M2RjY2Y3ZGU0MWFlMWVkZmY0OWExY2JlMjNiYTUuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/stefanie-heinzmann",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Stefanie Heinzmann findet am 21.12.2026 in Volkshaus, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-herr-pfenninger",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Herr Pfenninger",
-      "artist": "Herr Pfenninger",
-      "venue": "Kaufleuten - Festsaal",
-      "city": "Zürich",
-      "address": "Kaufleuten - Festsaal, ZÜRICH",
-      "dateLabel": "21.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-21T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/ODcxNDUzODBlNzU0ZTU2ODM4MzJiOWE3NDE1MjUwOWFfNmQ5ZGYzMzRlZjM1YzE0ZThiYjZkZmU5ODI3ZTYwNzYuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/herr-pfenninger",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Herr Pfenninger findet am 21.12.2026 in Kaufleuten - Festsaal, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-rockballaden-bei-kerzenschein",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Rockballaden bei Kerzenschein",
-      "artist": "Rockballaden bei Kerzenschein",
-      "venue": "Forum St. Katharinen",
-      "city": "St. Gallen",
-      "address": "Forum St. Katharinen, ST. GALLEN",
-      "dateLabel": "21.12.2026 - 22.03.2027",
-      "timeLabel": "",
-      "startIso": "2026-12-21T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/ZjViNmJmNzk0NmYzMWMxMzFjYWZiMWJkNTQ1NjI0OGVfMjhjZWE4NjcyMWY2MDQxOTlhNjNmYzNjMzEyMzZiMjEuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/rockballaden-bei-kerzenschein",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Rockballaden bei Kerzenschein findet am 21.12.2026 - 22.03.2027 in Forum St. Katharinen, ST. GALLEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-fabienne-erni-acoustic-evening-christmas-special",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Fabienne Erni - Acoustic Evening Christmas Special",
-      "artist": "Fabienne Erni - Acoustic Evening Christmas Special",
-      "venue": "Plaza",
-      "city": "Zürich",
-      "address": "Plaza, ZÜRICH",
-      "dateLabel": "21.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-21T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/MDQxOWNlNmEwYWM4ZDFiNjdkYzU3NjA1YjA3NDZiOTJfYjkyZmMwNDNhNDAzMGI2M2I1YTFlMzM0NmJiMDhiOTIuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/fabienne-erni-acoustic-evening-christmas-special",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Fabienne Erni - Acoustic Evening Christmas Special findet am 21.12.2026 in Plaza, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-i-quattro-swissmas-die-grosse-schweizer-weihnachtstournee-2026",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026",
-      "artist": "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026",
-      "venue": "Mehrere Veranstaltungsorte",
-      "city": "Schweiz",
-      "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "21.12.2026 - 22.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-21T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/MzBkZjFkZTNiMzg0ZjY0NDkyOWVhNGQyODI5MmY1MjlfMjU3MDNlZjAwNTY0ZGNkNDI5NWFiMzI2OGE4MzY0MjYuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/i-quattro-swissmas-die-grosse-schweizer-weihnachtstournee-2026",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026 findet am 21.12.2026 - 22.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
       "id": "starzone-philipp-fankhauser",
       "source": "starzone.ch",
       "isHighlight": false,
@@ -499,24 +354,24 @@
       ]
     },
     {
-      "id": "starzone-der-nussknacker-casse-noisette",
+      "id": "starzone-i-quattro-swissmas-die-grosse-schweizer-weihnachtstournee-2026",
       "source": "starzone.ch",
       "isHighlight": false,
-      "title": "Der Nussknacker / Casse Noisette",
-      "artist": "Der Nussknacker / Casse Noisette",
-      "venue": "Mehrere Veranstaltungsorte",
-      "city": "Schweiz",
-      "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "26.12.2026 - 27.12.2026",
+      "title": "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026",
+      "artist": "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026",
+      "venue": "St.-Marien-Kirche",
+      "city": "Solothurn",
+      "address": "St.-Marien-Kirche, SOLOTHURN",
+      "dateLabel": "22.12.2026",
       "timeLabel": "",
-      "startIso": "2026-12-26T18:00:00+02:00",
+      "startIso": "2026-12-22T18:00:00+02:00",
       "category": "Konzert & Event",
       "genre": "Live-Event",
       "badges": [
         "starzone Event"
       ],
-      "imageURL": "https://starzone.ch/thumb/ZTNhOTU4YTcxMDAyYjBkODI3ZWI2MjBjYmU3MmQwYjdfYzQyMDIyNjhlNDFiMWU3Y2QzYjRlNjY2NTFkMzgwMGUuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/der-nussknacker-casse-noisette",
+      "imageURL": "https://starzone.ch/thumb/MzBkZjFkZTNiMzg0ZjY0NDkyOWVhNGQyODI5MmY1MjlfMjU3MDNlZjAwNTY0ZGNkNDI5NWFiMzI2OGE4MzY0MjYuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/i-quattro-swissmas-die-grosse-schweizer-weihnachtstournee-2026",
       "minPrice": null,
       "maxPrice": null,
       "priceCategories": [],
@@ -524,7 +379,7 @@
       "ratingCount": 0,
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
-        "Der Nussknacker / Casse Noisette findet am 26.12.2026 - 27.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+        "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026 findet am 22.12.2026 in St.-Marien-Kirche, SOLOTHURN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     },
     {
@@ -554,6 +409,151 @@
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
         "Barry White Tribute Show by Tony Davis and Orchestra findet am 29.12.2026 - 30.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-touch-the-mountains-2027",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Touch the Mountains 2027",
+      "artist": "Touch the Mountains 2027",
+      "venue": "Touch the Mountains Interlaken",
+      "city": "Interlaken",
+      "address": "Touch the Mountains Interlaken, INTERLAKEN",
+      "dateLabel": "01.01.2027",
+      "timeLabel": "",
+      "startIso": "2027-01-01T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/MGFiOTRmMzlmMTM2YmZiYWMwYmFlM2Y4NDMwNDA5ODhfMjFkZDhmM2Y4ZGQyNjViOGI4ZDBmYTdkMDlhOGQwMmEuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/touch-the-mountains-2027",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Touch the Mountains 2027 findet am 01.01.2027 in Touch the Mountains Interlaken, INTERLAKEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-abba-gold-the-concert-show-2027-1",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "ABBA Gold - The Concert Show 2027",
+      "artist": "ABBA Gold - The Concert Show 2027",
+      "venue": "Mehrere Veranstaltungsorte",
+      "city": "Schweiz",
+      "address": "Mehrere Veranstaltungsorte",
+      "dateLabel": "03.01.2027 - 09.05.2027",
+      "timeLabel": "",
+      "startIso": "2027-01-03T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/YTQ2YTZiMzQ4NDEzYjVkNjFmNTc2MzA1ODQ5NmY1YmZfNzVhZDU3ZWZiODUyOWNmZmVhZjk2ZGMyYmRlNjE5NjguanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/abba-gold-the-concert-show-2027-1",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "ABBA Gold - The Concert Show 2027 findet am 03.01.2027 - 09.05.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-abba-mamma-mia-and-much-more",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Abba - Mamma Mia and much more",
+      "artist": "Abba - Mamma Mia and much more",
+      "venue": "Tonhalle",
+      "city": "St. Gallen",
+      "address": "Tonhalle, ST. GALLEN",
+      "dateLabel": "05.01.2027 - 27.03.2027",
+      "timeLabel": "",
+      "startIso": "2027-01-05T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/NTljYjFiODgxZWQ4NGI5OWUzYjg2ZTRhMjViZjM1ZDVfZDA4Njc5YjQ4NjBiOGYwOTQ1ODNlODM5Y2YwNTVlZTUuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/abba-mamma-mia-and-much-more",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Abba - Mamma Mia and much more findet am 05.01.2027 - 27.03.2027 in Tonhalle, ST. GALLEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-rock-the-opera",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Rock the Opera",
+      "artist": "Rock the Opera",
+      "venue": "Tonhalle - Grosser Saal",
+      "city": "Zürich",
+      "address": "Tonhalle - Grosser Saal, ZÜRICH",
+      "dateLabel": "06.01.2027",
+      "timeLabel": "",
+      "startIso": "2027-01-06T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/MDNmNDQzYzM4ZTU4ODA4YTQ5ZTc5NWJjNjk2NDkxMDhfODQ2ODlkNDQ2Njc5YmMyZjYwYmNiMjQxNTBiZTkzOTEuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/rock-the-opera",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Rock the Opera findet am 06.01.2027 in Tonhalle - Grosser Saal, ZÜRICH statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-abba-show-the-golden-years",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "ABBA Show - The Golden Years",
+      "artist": "ABBA Show - The Golden Years",
+      "venue": "Palazzo dei Congressi",
+      "city": "Lugano",
+      "address": "Palazzo dei Congressi, LUGANO",
+      "dateLabel": "08.01.2027",
+      "timeLabel": "",
+      "startIso": "2027-01-08T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/YzBiYjI4ZTVjZTVlZWFkMmIzZjM1MWZmNjM4ZWEzODJfNDgxNmE3NWVjMDI0NmRiM2ZjNGRjYzk4MmM3ZmE1NjYuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/abba-show-the-golden-years",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "ABBA Show - The Golden Years findet am 08.01.2027 in Palazzo dei Congressi, LUGANO statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     }
   ]
