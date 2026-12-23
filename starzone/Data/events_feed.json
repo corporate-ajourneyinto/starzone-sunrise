@@ -1,7 +1,7 @@
 {
   "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
   "starzoneEventsURL": "https://starzone.ch/de/page/events",
-  "fetchedAt": "2026-12-22T06:48:43Z",
+  "fetchedAt": "2026-12-23T06:47:54Z",
   "fabricCount": 0,
   "totalCount": 19,
   "events": [
@@ -275,9 +275,9 @@
       "venue": "Mehrere Veranstaltungsorte",
       "city": "Schweiz",
       "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "22.12.2026 - 04.12.2027",
+      "dateLabel": "23.12.2026 - 04.12.2027",
       "timeLabel": "",
-      "startIso": "2026-12-22T18:00:00+02:00",
+      "startIso": "2026-12-23T18:00:00+02:00",
       "category": "Konzert & Event",
       "genre": "Live-Event",
       "badges": [
@@ -292,7 +292,7 @@
       "ratingCount": 0,
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
-        "Philipp Fankhauser findet am 22.12.2026 - 04.12.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+        "Philipp Fankhauser findet am 23.12.2026 - 04.12.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     },
     {
@@ -301,12 +301,12 @@
       "isHighlight": false,
       "title": "Eliane - Magic Christmas 2026",
       "artist": "Eliane - Magic Christmas 2026",
-      "venue": "Mehrere Veranstaltungsorte",
-      "city": "Schweiz",
-      "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "22.12.2026 - 23.12.2026",
+      "venue": "Der MaiHof",
+      "city": "Luzern",
+      "address": "Der MaiHof, LUZERN",
+      "dateLabel": "23.12.2026",
       "timeLabel": "",
-      "startIso": "2026-12-22T18:00:00+02:00",
+      "startIso": "2026-12-23T18:00:00+02:00",
       "category": "Konzert & Event",
       "genre": "Live-Event",
       "badges": [
@@ -321,65 +321,7 @@
       "ratingCount": 0,
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
-        "Eliane - Magic Christmas 2026 findet am 22.12.2026 - 23.12.2026 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-marie-louise-werth-and-band-merry-christmas-tour-2026",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Marie Louise Werth & Band – Merry Christmas Tour 2026",
-      "artist": "Marie Louise Werth & Band – Merry Christmas Tour 2026",
-      "venue": "Forum Landquart",
-      "city": "Landquart",
-      "address": "Forum Landquart, LANDQUART",
-      "dateLabel": "22.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-22T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/ZjlhNzEwNzhhYmQzOGZiYTViNjNiYTEyMmRiMDk5ZmNfNmE4YzRlYWFiMjZiYjc0OWZjYjVhMGEwMjQ3OTQwM2QuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/marie-louise-werth-and-band-merry-christmas-tour-2026",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Marie Louise Werth & Band – Merry Christmas Tour 2026 findet am 22.12.2026 in Forum Landquart, LANDQUART statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-i-quattro-swissmas-die-grosse-schweizer-weihnachtstournee-2026",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026",
-      "artist": "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026",
-      "venue": "St.-Marien-Kirche",
-      "city": "Solothurn",
-      "address": "St.-Marien-Kirche, SOLOTHURN",
-      "dateLabel": "22.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-22T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/MzBkZjFkZTNiMzg0ZjY0NDkyOWVhNGQyODI5MmY1MjlfMjU3MDNlZjAwNTY0ZGNkNDI5NWFiMzI2OGE4MzY0MjYuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/i-quattro-swissmas-die-grosse-schweizer-weihnachtstournee-2026",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026 findet am 22.12.2026 in St.-Marien-Kirche, SOLOTHURN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+        "Eliane - Magic Christmas 2026 findet am 23.12.2026 in Der MaiHof, LUZERN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     },
     {
@@ -554,6 +496,64 @@
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
         "ABBA Show - The Golden Years findet am 08.01.2027 in Palazzo dei Congressi, LUGANO statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-forever-young-rock-n-roll-bis-zum-schluss",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Forever Young - Rock’n’Roll bis zum Schluss",
+      "artist": "Forever Young - Rock’n’Roll bis zum Schluss",
+      "venue": "Mehrere Veranstaltungsorte",
+      "city": "Schweiz",
+      "address": "Mehrere Veranstaltungsorte",
+      "dateLabel": "08.01.2027 - 06.02.2027",
+      "timeLabel": "",
+      "startIso": "2027-01-08T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/MTZjYWY3NDBhYmM4YTU4MmUyMmJhYWExOGIwYWJhODVfYTJmNWZkN2E5YjE4NDE3MDdlYmFiZjliM2I0NGQxMmEuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/forever-young-rock-n-roll-bis-zum-schluss",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Forever Young - Rock’n’Roll bis zum Schluss findet am 08.01.2027 - 06.02.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-gruezi-italia",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Grüezi Italia",
+      "artist": "Grüezi Italia",
+      "venue": "Mehrere Veranstaltungsorte",
+      "city": "Schweiz",
+      "address": "Mehrere Veranstaltungsorte",
+      "dateLabel": "09.01.2027 - 05.06.2027",
+      "timeLabel": "",
+      "startIso": "2027-01-09T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/NDIzNjY4YjJjNzAwYzQzNDRiMDQwZDNkMGExZTVjNDFfNGUxOWI1NGRiODY4MzA1NmI0ZjRiMjZkMjdiMjQ4YjEuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/gruezi-italia",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Grüezi Italia findet am 09.01.2027 - 05.06.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     }
   ]
