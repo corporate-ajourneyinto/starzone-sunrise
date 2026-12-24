@@ -1,7 +1,7 @@
 {
   "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
   "starzoneEventsURL": "https://starzone.ch/de/page/events",
-  "fetchedAt": "2026-12-23T06:47:54Z",
+  "fetchedAt": "2026-12-24T06:49:08Z",
   "fabricCount": 0,
   "totalCount": 19,
   "events": [
@@ -267,64 +267,6 @@
       ]
     },
     {
-      "id": "starzone-philipp-fankhauser",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Philipp Fankhauser",
-      "artist": "Philipp Fankhauser",
-      "venue": "Mehrere Veranstaltungsorte",
-      "city": "Schweiz",
-      "address": "Mehrere Veranstaltungsorte",
-      "dateLabel": "23.12.2026 - 04.12.2027",
-      "timeLabel": "",
-      "startIso": "2026-12-23T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/OTUyMjk4YzhjNmI2ZmRmYTUzNzgxZTVjNzU2NWMwMGFfYzBlYmYzYWY4YTk1MDQ3NzY4YmU2OTFmNDE5Nzk0ZGIuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/philipp-fankhauser",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Philipp Fankhauser findet am 23.12.2026 - 04.12.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
-      "id": "starzone-eliane-magic-christmas-2026",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Eliane - Magic Christmas 2026",
-      "artist": "Eliane - Magic Christmas 2026",
-      "venue": "Der MaiHof",
-      "city": "Luzern",
-      "address": "Der MaiHof, LUZERN",
-      "dateLabel": "23.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-23T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/Mjk3NDc0ZGRkMTE4ODdjMGY1ZDgxMDIyY2NhODM2YTFfY2Q3YzJkNzk1ZGYwYzljNGI5NDA5ZTFmMzM2ZGZlNTYuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/eliane-magic-christmas-2026",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Eliane - Magic Christmas 2026 findet am 23.12.2026 in Der MaiHof, LUZERN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
       "id": "starzone-barry-white-tribute-show-by-tony-davis-and-orchestra",
       "source": "starzone.ch",
       "isHighlight": false,
@@ -554,6 +496,64 @@
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
         "Grüezi Italia findet am 09.01.2027 - 05.06.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-volxrox-and-george",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "VolXRoX & George",
+      "artist": "VolXRoX & George",
+      "venue": "Kulturfabrik Kofmehl",
+      "city": "Solothurn",
+      "address": "Kulturfabrik Kofmehl, SOLOTHURN",
+      "dateLabel": "09.01.2027",
+      "timeLabel": "",
+      "startIso": "2027-01-09T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ODUwYWVlMzhlNGEwOWVmNjdiNTFlMmM1MzljY2U3YTdfOWQ3OWQ2M2JlYzc3MmEzZGI4OWRlYmVmMjQ5M2ZhNGYuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/volxrox-and-george",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "VolXRoX & George findet am 09.01.2027 in Kulturfabrik Kofmehl, SOLOTHURN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-alex-mergio-and-the-hillbilly-court",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "Alex Merigo and the Hillbilly Court",
+      "artist": "Alex Merigo and the Hillbilly Court",
+      "venue": "Rössli Kultursaal",
+      "city": "Uetendorf",
+      "address": "Rössli Kultursaal, UETENDORF",
+      "dateLabel": "09.01.2027",
+      "timeLabel": "",
+      "startIso": "2027-01-09T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/NjA1M2RiNTE0NTFkMjFjNmQwNjY0OGFjOTIyNWI4ZmNfMWRmN2U0OTMzZjdjMTgzZWExNGM3ODNmNzcwNTk2ZTMuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/alex-mergio-and-the-hillbilly-court",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "Alex Merigo and the Hillbilly Court findet am 09.01.2027 in Rössli Kultursaal, UETENDORF statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     }
   ]
