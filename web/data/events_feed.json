@@ -1,7 +1,7 @@
 {
   "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
   "starzoneEventsURL": "https://starzone.ch/de/page/events",
-  "fetchedAt": "2026-12-24T06:49:08Z",
+  "fetchedAt": "2026-12-25T06:51:54Z",
   "fabricCount": 0,
   "totalCount": 19,
   "events": [
