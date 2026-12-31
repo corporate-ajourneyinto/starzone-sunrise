@@ -1,7 +1,7 @@
 {
   "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
   "starzoneEventsURL": "https://starzone.ch/de/page/events",
-  "fetchedAt": "2026-12-30T13:40:44Z",
+  "fetchedAt": "2026-12-31T13:54:42Z",
   "fabricCount": 0,
   "totalCount": 19,
   "events": [
@@ -267,35 +267,6 @@
       ]
     },
     {
-      "id": "starzone-barry-white-tribute-show-by-tony-davis-and-orchestra",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Barry White Tribute Show by Tony Davis and Orchestra",
-      "artist": "Barry White Tribute Show by Tony Davis and Orchestra",
-      "venue": "Musical Theater",
-      "city": "Basel",
-      "address": "Musical Theater, BASEL",
-      "dateLabel": "30.12.2026",
-      "timeLabel": "",
-      "startIso": "2026-12-30T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/NGJkNzgzZjVhZDY0NTY3NTY2MzQ0NGY3NDBkMDQ3OGZfMDZkMjVhYTUxNzJmYWYxMTFiZWJiNjdmZDU5ZWMzYzEuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/barry-white-tribute-show-by-tony-davis-and-orchestra",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Barry White Tribute Show by Tony Davis and Orchestra findet am 30.12.2026 in Musical Theater, BASEL statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
       "id": "starzone-touch-the-mountains-2027",
       "source": "starzone.ch",
       "isHighlight": false,
@@ -554,6 +525,35 @@
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
         "Alex Merigo and the Hillbilly Court findet am 09.01.2027 in Rössli Kultursaal, UETENDORF statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-10-years-dmb-records",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "10 Years DMB Records",
+      "artist": "10 Years DMB Records",
+      "venue": "Sedel",
+      "city": "Emmenbrücke",
+      "address": "Sedel, EMMENBRÜCKE",
+      "dateLabel": "09.01.2027",
+      "timeLabel": "",
+      "startIso": "2027-01-09T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ZGE1ZTMxYmFlMTIzNzExOGY3NDM0NmQ1OWQyODNjMzFfZDkzMjE3NDk1MTg5YjUxMjkzZmI0MTk1YmRiZmRlNWUuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/10-years-dmb-records",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "10 Years DMB Records findet am 09.01.2027 in Sedel, EMMENBRÜCKE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     }
   ]
