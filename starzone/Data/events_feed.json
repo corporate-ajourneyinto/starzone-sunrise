@@ -1,7 +1,7 @@
 {
   "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
   "starzoneEventsURL": "https://starzone.ch/de/page/events",
-  "fetchedAt": "2026-12-31T13:54:42Z",
+  "fetchedAt": "2027-01-01T14:30:21Z",
   "fabricCount": 0,
   "totalCount": 19,
   "events": [
@@ -272,9 +272,9 @@
       "isHighlight": false,
       "title": "Touch the Mountains 2027",
       "artist": "Touch the Mountains 2027",
-      "venue": "Touch the Mountains Interlaken",
-      "city": "Interlaken",
-      "address": "Touch the Mountains Interlaken, INTERLAKEN",
+      "venue": "Schweiz",
+      "city": "Schweiz",
+      "address": "",
       "dateLabel": "01.01.2027",
       "timeLabel": "",
       "startIso": "2027-01-01T18:00:00+02:00",
@@ -292,7 +292,7 @@
       "ratingCount": 0,
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
-        "Touch the Mountains 2027 findet am 01.01.2027 in Touch the Mountains Interlaken, INTERLAKEN statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+        "Touch the Mountains 2027 findet am 01.01.2027 in der Schweiz statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     },
     {
