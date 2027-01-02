@@ -1,7 +1,7 @@
 {
   "fabricFeedURL": "https://raw.githubusercontent.com/amaajourneyinto/dataexchange/main/msFabric/EventData-Feed.json",
   "starzoneEventsURL": "https://starzone.ch/de/page/events",
-  "fetchedAt": "2027-01-01T14:30:21Z",
+  "fetchedAt": "2027-01-02T13:00:30Z",
   "fabricCount": 0,
   "totalCount": 19,
   "events": [
@@ -267,35 +267,6 @@
       ]
     },
     {
-      "id": "starzone-touch-the-mountains-2027",
-      "source": "starzone.ch",
-      "isHighlight": false,
-      "title": "Touch the Mountains 2027",
-      "artist": "Touch the Mountains 2027",
-      "venue": "Schweiz",
-      "city": "Schweiz",
-      "address": "",
-      "dateLabel": "01.01.2027",
-      "timeLabel": "",
-      "startIso": "2027-01-01T18:00:00+02:00",
-      "category": "Konzert & Event",
-      "genre": "Live-Event",
-      "badges": [
-        "starzone Event"
-      ],
-      "imageURL": "https://starzone.ch/thumb/MGFiOTRmMzlmMTM2YmZiYWMwYmFlM2Y4NDMwNDA5ODhfMjFkZDhmM2Y4ZGQyNjViOGI4ZDBmYTdkMDlhOGQwMmEuanBn",
-      "ticketURL": "https://starzone.ch/de/page/event/touch-the-mountains-2027",
-      "minPrice": null,
-      "maxPrice": null,
-      "priceCategories": [],
-      "rating": null,
-      "ratingCount": 0,
-      "promoter": "starzone presented by Sunrise",
-      "paragraphs": [
-        "Touch the Mountains 2027 findet am 01.01.2027 in der Schweiz statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
-      ]
-    },
-    {
       "id": "starzone-abba-gold-the-concert-show-2027-1",
       "source": "starzone.ch",
       "isHighlight": false,
@@ -554,6 +525,35 @@
       "promoter": "starzone presented by Sunrise",
       "paragraphs": [
         "10 Years DMB Records findet am 09.01.2027 in Sedel, EMMENBRÜCKE statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
+      ]
+    },
+    {
+      "id": "starzone-the-wall-and-the-dark-side-of-the-moon-performed-by-friends-of-floyd",
+      "source": "starzone.ch",
+      "isHighlight": false,
+      "title": "The Wall and The Dark Side of the Moon performed by Friends of Floyd",
+      "artist": "The Wall and The Dark Side of the Moon performed by Friends of Floyd",
+      "venue": "Mehrere Veranstaltungsorte",
+      "city": "Schweiz",
+      "address": "Mehrere Veranstaltungsorte",
+      "dateLabel": "10.01.2027 - 19.04.2027",
+      "timeLabel": "",
+      "startIso": "2027-01-10T18:00:00+02:00",
+      "category": "Konzert & Event",
+      "genre": "Live-Event",
+      "badges": [
+        "starzone Event"
+      ],
+      "imageURL": "https://starzone.ch/thumb/ZmU2MTRhZjJmMWUxMmE4NmJhNjBiNzVjMmY0OTE1MDRfOThjZWQzZDg0YmQ4ZDYwMDA0MTZlZTJhZGM0Njk0MzcuanBn",
+      "ticketURL": "https://starzone.ch/de/page/event/the-wall-and-the-dark-side-of-the-moon-performed-by-friends-of-floyd",
+      "minPrice": null,
+      "maxPrice": null,
+      "priceCategories": [],
+      "rating": null,
+      "ratingCount": 0,
+      "promoter": "starzone presented by Sunrise",
+      "paragraphs": [
+        "The Wall and The Dark Side of the Moon performed by Friends of Floyd findet am 10.01.2027 - 19.04.2027 in Mehrere Veranstaltungsorte statt. Sichere dir deine Tickets mit exklusiven starzone & Sunrise Vorteilen."
       ]
     }
   ]
